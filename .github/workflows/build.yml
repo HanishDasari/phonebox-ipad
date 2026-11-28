@@ -228,7 +228,7 @@ jobs:
           open=$(gh issue list --state open --search "in:title \"$ISSUE_TITLE\"" --json number --jq '.[0].number // empty')
           if [ -n "$problems" ]; then
             {
-              echo "PhoneBox $VERSION was published, but without some of the iPad additions, because upstream changed the code they hook into:"
+              echo "PhoneBox $VERSION was published, but without some of the iPad additions (upstream changed the code they hook into, or they no longer compile against it):"
               echo
               echo "$problems"
               if [ -s compile-errors.txt ]; then

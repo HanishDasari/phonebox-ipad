@@ -267,7 +267,7 @@ final class IPadExtras: NSObject, WKScriptMessageHandler {
         streamTask = nil
     }
 
-    private static func streamSession(pin: String) -> URLSession {
+    nonisolated private static func streamSession(pin: String) -> URLSession {
         let configuration = URLSessionConfiguration.ephemeral
         configuration.timeoutIntervalForRequest = 8 // the agent sends "state" every second: 8 s of silence is a dead link
         configuration.timeoutIntervalForResource = 7 * 24 * 3600
@@ -279,7 +279,7 @@ final class IPadExtras: NSObject, WKScriptMessageHandler {
     }
 
     /// Server-sent events, read byte by byte (URLSession's `lines` drops the empty lines that end an event).
-    private static func readEvents(
+    nonisolated private static func readEvents(
         _ bytes: URLSession.AsyncBytes,
         until deadline: Date,
         deliver: (String, String) async -> Void
@@ -319,7 +319,7 @@ final class IPadExtras: NSObject, WKScriptMessageHandler {
     // MARK: - Helpers
 
     private func run(_ script: String) {
-        let send = { [weak self] in self?.webView?.evaluateJavaScript(script, completionHandler: nil) }
+        let send: () -> Void = { [weak self] in self?.webView?.evaluateJavaScript(script, completionHandler: nil) }
         if Thread.isMainThread { send() } else { DispatchQueue.main.async(execute: send) }
     }
 

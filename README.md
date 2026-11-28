@@ -7,16 +7,38 @@ using only a Windows PC: no Mac or Xcode needed.
 **How it works**
 
 - Every 6 hours, [a GitHub Actions workflow](.github/workflows/build.yml) checks PhoneBox for new commits.
-- If the iOS app (`ios/`) or the panel it shows (`android/app/src/main/assets/www/`) changed, it builds a new
-  `PhoneBox.ipa` on a GitHub Mac runner and publishes it under [Releases](../../releases).
+- If the iOS app (`ios/`), the panel it shows (`android/app/src/main/assets/www/`) or this repo's iPad additions
+  changed, it builds a new `PhoneBox.ipa` on a GitHub Mac runner and publishes it under [Releases](../../releases).
 - It also updates [`altstore.json`](altstore.json). AltStore on the iPad follows this file, so it sees each new
   build and offers it as an update.
 
 The IPA is unsigned. AltStore (or Sideloadly) signs it with your own Apple ID when it installs it.
 
-> These builds are unofficial, and upstream calls the iOS app experimental. It doesn't have the Android-only panel
-> features. Report app bugs to [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox/issues) only if they also
-> happen in a build made from upstream's own instructions.
+## iPad additions
+
+Each build adds a few things to upstream's iOS app that its Android app already has. They're in
+[`patches/`](patches) and get applied by [`scripts/apply_patches.py`](scripts/apply_patches.py):
+
+| Addition | What it does |
+| --- | --- |
+| **Keep awake** (`extras`) | Keeps the screen on while PhoneBox is open, so the iPad doesn't dim or lock on your desk. |
+| **Live stream** (`stream`) | Opens the agent's live connection. Claude Code Allow/Deny prompts, notifications, page switches and stats arrive instantly instead of on the next one-second check. |
+| **Native bridge** (`extras`) | Night screen and brightness rules set the real screen brightness, which goes back to normal when you leave the app. Also reports the iPad's battery to the PC (charge guard, battery widgets), follows your 12/24-hour setting, and plays haptics on iPhones. |
+| **Dictation** (`dictation`) | The Dictation widget uses iOS speech recognition. iOS asks for microphone and speech permission the first time. |
+| **App icon** (`icon`) | The PhoneBox icon instead of a blank one. Dropped automatically once upstream ships its own. |
+
+**How each addition is applied:**
+
+- Each addition finds its place by matching a line of upstream code. If an upstream change removes that line, the
+  addition is skipped and the rest still go in.
+- If the app doesn't compile with the additions, the workflow builds plain upstream instead.
+- In both cases you still get the update. An issue titled **"iPad additions need attention"** opens in this repo,
+  saying what was left out. It closes itself once every addition applies again.
+
+> These builds are unofficial, and upstream calls the iOS app experimental. Some Android-only features are still
+> missing, such as the light and proximity sensors, volume-key page flipping and screen pinning. Report app bugs to
+> [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox/issues) only if they also happen without the iPad
+> additions below.
 
 ---
 
