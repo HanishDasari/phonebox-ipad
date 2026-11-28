@@ -20,10 +20,21 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "PhoneBox scans the pairing QR code that your desktop agent shows.",
-          "NSLocalNetworkUsageDescription": "PhoneBox connects to your paired computer on the local network or Tailscale."
+          "NSLocalNetworkUsageDescription": "PhoneBox connects to your paired computer on the local network or Tailscale.",
+          "NSMicrophoneUsageDescription": "PhoneBox uses the microphone only while the Dictation widget is listening, to type what you say on your computer.",
+          "NSSpeechRecognitionUsageDescription": "PhoneBox turns what you say into text for the Dictation widget."
         }
       },
       "versions": [
+        {
+          "version": "0.1.0.3",
+          "buildVersion": "3",
+          "date": "2026-11-28T23:08:30Z",
+          "localizedDescription": "Built from PhoneBox commit 2c2bcc5.",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.3/PhoneBox.ipa",
+          "size": 1988443,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.0.2",
           "buildVersion": "2",
@@ -43,11 +54,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.2",
-      "versionDate": "2026-11-28T23:05:14Z",
+      "version": "0.1.0.3",
+      "versionDate": "2026-11-28T23:08:30Z",
       "versionDescription": "Built from PhoneBox commit 2c2bcc5.",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.2/PhoneBox.ipa",
-      "size": 1937935
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.3/PhoneBox.ipa",
+      "size": 1988443
     }
   ],
   "news": []
