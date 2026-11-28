@@ -16,8 +16,29 @@
       "iconURL": "https://raw.githubusercontent.com/HanishDasari/phonebox-ipad/main/icon.png",
       "tintColor": "#3B82F6",
       "screenshots": [],
-      "appPermissions": { "entitlements": [], "privacy": {} },
-      "versions": []
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "PhoneBox scans the pairing QR code that your desktop agent shows.",
+          "NSLocalNetworkUsageDescription": "PhoneBox connects to your paired computer on the local network or Tailscale."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0.1",
+          "buildVersion": "1",
+          "date": "2026-11-28T22:54:31Z",
+          "localizedDescription": "Built from PhoneBox commit 2c2bcc5.",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.1/PhoneBox.ipa",
+          "size": 1937933,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.1.0.1",
+      "versionDate": "2026-11-28T22:54:31Z",
+      "versionDescription": "Built from PhoneBox commit 2c2bcc5.",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.1/PhoneBox.ipa",
+      "size": 1937933
     }
   ],
   "news": []
