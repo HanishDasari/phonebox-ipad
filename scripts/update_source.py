@@ -30,6 +30,7 @@ def main() -> None:
     p.add_argument("--size", required=True, type=int)
     p.add_argument("--info-plist", required=True, help="the built app's Info.plist converted to JSON")
     p.add_argument("--notes", default="")
+    p.add_argument("--patches", default="", help="hash of patches/ and the patch script this build used")
     a = p.parse_args()
 
     info = json.loads(Path(a.info_plist).read_text(encoding="utf-8"))
@@ -62,7 +63,8 @@ def main() -> None:
     app["size"] = entry["size"]
 
     SOURCE.write_text(json.dumps(source, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    STATE.write_text(json.dumps({"upstreamCommit": a.sha, "version": a.version, "date": date}, indent=2) + "\n", encoding="utf-8")
+    state = {"upstreamCommit": a.sha, "patches": a.patches, "version": a.version, "date": date}
+    STATE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
     print(f"altstore.json now offers {a.version} ({a.url})")
 
 
