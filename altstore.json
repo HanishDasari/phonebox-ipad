@@ -25,6 +25,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.2",
+          "buildVersion": "2",
+          "date": "2026-11-28T23:05:14Z",
+          "localizedDescription": "Built from PhoneBox commit 2c2bcc5.",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.2/PhoneBox.ipa",
+          "size": 1937935,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.1",
           "buildVersion": "1",
           "date": "2026-11-28T22:54:31Z",
@@ -34,11 +43,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.1",
-      "versionDate": "2026-11-28T22:54:31Z",
+      "version": "0.1.0.2",
+      "versionDate": "2026-11-28T23:05:14Z",
       "versionDescription": "Built from PhoneBox commit 2c2bcc5.",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.1/PhoneBox.ipa",
-      "size": 1937933
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.2/PhoneBox.ipa",
+      "size": 1937935
     }
   ],
   "news": []
