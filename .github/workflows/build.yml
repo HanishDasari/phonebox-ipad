@@ -1,0 +1,181 @@
+# Watches github.com/ersinkoc/phonebox and builds a new iPad/iPhone IPA of its iOS app whenever the app or the
+# panel it shows (android/app/src/main/assets/www) changes. Each build becomes a GitHub release, and altstore.json
+# (the AltStore source the iPad follows) is updated so AltStore offers the update.
+name: Build PhoneBox for iPad
+
+on:
+  schedule:
+    - cron: "23 */6 * * *" # every 6 hours
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Build even if nothing changed upstream"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+env:
+  UPSTREAM: ersinkoc/phonebox
+
+jobs:
+  check:
+    name: Look for upstream changes
+    runs-on: ubuntu-latest
+    outputs:
+      build: ${{ steps.check.outputs.build }}
+      sha: ${{ steps.check.outputs.sha }}
+      last: ${{ steps.check.outputs.last }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          set -euo pipefail
+          sha=$(gh api "repos/$UPSTREAM/commits/main" --jq .sha)
+          last=$(jq -r '.upstreamCommit // ""' last-build.json 2>/dev/null || true)
+          echo "upstream main: $sha   last build: ${last:-none}"
+          build=false
+          if [ "$FORCE" = "true" ] || [ -z "$last" ]; then
+            build=true
+          elif [ "$sha" != "$last" ]; then
+            # Only rebuild when the iOS app or the panel changed. If the compare fails (history rewritten), rebuild.
+            if changed=$(gh api "repos/$UPSTREAM/compare/$last...$sha" --jq \
+                '[.files[]?.filename | select(startswith("ios/") or startswith("android/app/src/main/assets/www/"))] | length'); then
+              echo "relevant files changed: $changed"
+              [ "$changed" != "0" ] && build=true
+            else
+              build=true
+            fi
+          fi
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "last=$last" >> "$GITHUB_OUTPUT"
+
+      # GitHub turns off scheduled workflows in repositories with no commits for 60 days. If PhoneBox's iOS app goes
+      # quiet for that long, this keeps the watcher alive.
+      - name: Keep the schedule alive
+        run: |
+          set -euo pipefail
+          age=$(( $(date +%s) - $(git log -1 --format=%ct) ))
+          if [ "$age" -gt $((45 * 86400)) ]; then
+            date -u +%Y-%m-%dT%H:%M:%SZ > last-check.txt
+            git config user.name "github-actions[bot]"
+            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git add last-check.txt
+            git commit -m "Keep the build schedule alive"
+            git push
+          fi
+
+  build:
+    name: Build the IPA
+    needs: check
+    if: needs.check.outputs.build == 'true'
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get PhoneBox
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.UPSTREAM }}
+          ref: ${{ needs.check.outputs.sha }}
+          path: upstream
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Upstream's own unit tests
+        run: swift test --package-path upstream/ios/PhoneBox/PhoneBoxKit
+
+      - name: Generate the Xcode project
+        working-directory: upstream/ios/PhoneBox
+        run: xcodegen generate
+
+      - name: Build for iPad/iPhone (unsigned; AltStore or Sideloadly signs it on install)
+        working-directory: upstream/ios/PhoneBox
+        run: |
+          xcodebuild \
+            -project PhoneBox.xcodeproj \
+            -scheme PhoneBox \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package PhoneBox.ipa
+        id: pkg
+        run: |
+          set -euo pipefail
+          app="upstream/ios/PhoneBox/build/Build/Products/Release-iphoneos/PhoneBox.app"
+          for f in Info.plist PanelShim.js www/index.html www/main.js www/style.css; do test -f "$app/$f"; done
+          base=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$app/Info.plist")
+          # Upstream's version stays 0.1.0 between changes, so add this run's number to give AltStore a newer version.
+          version="$base.${{ github.run_number }}"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $version" "$app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${{ github.run_number }}" "$app/Info.plist"
+          plutil -convert json -o Info.json "$app/Info.plist"
+          mkdir -p out/Payload
+          cp -R "$app" out/Payload/
+          (cd out && zip -qry PhoneBox.ipa Payload)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "size=$(stat -f%z out/PhoneBox.ipa)" >> "$GITHUB_OUTPUT"
+
+      - name: Release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ needs.check.outputs.sha }}
+          LAST: ${{ needs.check.outputs.last }}
+        run: |
+          set -euo pipefail
+          {
+            echo "PhoneBox iOS app built from [\`${SHA:0:7}\`](https://github.com/$UPSTREAM/commit/$SHA)."
+            echo
+            if [ -n "$LAST" ] && commits=$(gh api "repos/$UPSTREAM/compare/$LAST...$SHA" --jq \
+                '.commits | reverse | .[:25][] | "- " + (.commit.message | split("\n")[0])'); then
+              echo "Upstream changes since the last build:"
+              echo "$commits"
+              echo
+            fi
+            echo "PhoneBox is MIT licensed, © Ersin Koç: https://github.com/$UPSTREAM/blob/main/LICENSE"
+          } > notes.md
+          cat notes.md
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.pkg.outputs.version }}
+        run: |
+          gh release create "v$VERSION" out/PhoneBox.ipa \
+            --title "PhoneBox $VERSION" --notes-file notes.md --latest
+
+      - name: Update the AltStore source
+        env:
+          VERSION: ${{ steps.pkg.outputs.version }}
+          SIZE: ${{ steps.pkg.outputs.size }}
+          SHA: ${{ needs.check.outputs.sha }}
+        run: |
+          set -euo pipefail
+          url="https://github.com/${{ github.repository }}/releases/download/v$VERSION/PhoneBox.ipa"
+          notes=$(sed -n '3,30p' notes.md | grep '^- ' || true)
+          python3 scripts/update_source.py --version "$VERSION" --build "${{ github.run_number }}" --sha "$SHA" \
+            --url "$url" --size "$SIZE" --info-plist Info.json --notes "$notes"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add altstore.json last-build.json
+          git commit -m "PhoneBox $VERSION"
+          git pull --rebase
+          git push

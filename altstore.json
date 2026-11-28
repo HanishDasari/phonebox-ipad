@@ -1,0 +1,24 @@
+{
+  "name": "PhoneBox for iPad",
+  "identifier": "io.github.hanishdasari.phonebox-ipad",
+  "subtitle": "Automatic builds of PhoneBox's iOS app",
+  "description": "Unofficial builds of the experimental PhoneBox iOS app (github.com/ersinkoc/phonebox), made automatically by GitHub Actions whenever the app or its panel changes upstream.",
+  "iconURL": "https://raw.githubusercontent.com/HanishDasari/phonebox-ipad/main/icon.png",
+  "website": "https://github.com/HanishDasari/phonebox-ipad",
+  "tintColor": "#3B82F6",
+  "apps": [
+    {
+      "name": "PhoneBox",
+      "bundleIdentifier": "net.oxog.phonebox.ios",
+      "developerName": "Ersin Koç (built by phonebox-ipad)",
+      "subtitle": "Your computer's desk panel",
+      "localizedDescription": "Shows the PhoneBox desk panel (PC stats, AI coding sessions, media controls, shortcuts and more) from the PhoneBox desktop agent on your computer. Pair it with the QR code in the agent's settings (General > Wi-Fi & Tailscale > Pair a phone over Wi-Fi).",
+      "iconURL": "https://raw.githubusercontent.com/HanishDasari/phonebox-ipad/main/icon.png",
+      "tintColor": "#3B82F6",
+      "screenshots": [],
+      "appPermissions": { "entitlements": [], "privacy": {} },
+      "versions": []
+    }
+  ],
+  "news": []
+}
