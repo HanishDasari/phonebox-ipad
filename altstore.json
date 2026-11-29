@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.5",
+          "buildVersion": "5",
+          "date": "2026-11-29T20:44:18Z",
+          "localizedDescription": "- Roadmap: screen blackouts with an NVIDIA card (#902) (#906)\n- Scoop and winget manifests for 0.10.1\n- Prepare PhoneBox 0.10.1 (#900)\n- Roadmap: widgets for one orientation only (#897) (#899)\n- Changelog: #878, #883, #885; roadmap: Gentle Shell done (#898)\n- Gentle Shell sessions as their own provider (#883, #860) (#896)\n- Roadmap: #879, #881, #887, #890, #891 (#895)\n- Steam activity nullnull (#878) and compact iPhone pairing layout (#885) (#894)\n- Settings page: work again with the live preview stage saved (#882, #889) (#893)\n- Linux: Now Playing shows and controls the player that is playing, not playerctl's first (#833)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.5/PhoneBox.ipa",
+          "size": 2037513,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.4",
           "buildVersion": "4",
           "date": "2026-11-29T07:44:32Z",
@@ -63,11 +72,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.4",
-      "versionDate": "2026-11-29T07:44:32Z",
-      "versionDescription": "- Linux: Discord widgets find a Flatpak or Snap Discord's IPC socket (#828)\n- Changelog: #830, #832 and #834 with their authors (#839)\n- Claude Code: reply to a finished turn from the phone (Stop hook) (#830)\n- Linux: Control Deck display brightness on KDE Plasma (org.kde.ScreenBrightness) (#834)\n- Panel: widgets scale with their size on iOS 15 and older WebViews (#832)\n- GitHub widget: tap a pull request to open it on the phone (#825)\n- Roadmap: #824 and the Linux items of #829; MQTT in the agent is done (#831)\n- MQTT: publish actions from the MQTT widget (#732) (#818)\n- Control Deck: a power plan chosen on the phone is shown active at once (#822)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.4/PhoneBox.ipa",
-      "size": 2018268
+      "version": "0.1.0.5",
+      "versionDate": "2026-11-29T20:44:18Z",
+      "versionDescription": "- Roadmap: screen blackouts with an NVIDIA card (#902) (#906)\n- Scoop and winget manifests for 0.10.1\n- Prepare PhoneBox 0.10.1 (#900)\n- Roadmap: widgets for one orientation only (#897) (#899)\n- Changelog: #878, #883, #885; roadmap: Gentle Shell done (#898)\n- Gentle Shell sessions as their own provider (#883, #860) (#896)\n- Roadmap: #879, #881, #887, #890, #891 (#895)\n- Steam activity nullnull (#878) and compact iPhone pairing layout (#885) (#894)\n- Settings page: work again with the live preview stage saved (#882, #889) (#893)\n- Linux: Now Playing shows and controls the player that is playing, not playerctl's first (#833)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.5/PhoneBox.ipa",
+      "size": 2037513
     }
   ],
   "news": []
