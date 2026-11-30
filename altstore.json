@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.6",
+          "buildVersion": "6",
+          "date": "2026-11-30T08:46:49Z",
+          "localizedDescription": "- Settings: Connect Spotify keeps its section open and shows the link and the redirect address (#914, #933) (#934)\n- Scoop and winget manifests for 0.10.2\n- Prepare PhoneBox 0.10.2 (#931)\n- Turkish translation fixes (#926) and MIUI setup steps (#927) (#929)\n- Linux: Spectrum bars through parec (#854) and All apps follow-ups (#888) (#923)\n- Claude Code: answer its questions from the phone (#918, #874) (#925)\n- Windows: ask monitors for brightness only while a brightness widget is shown (#902) (#907)\n- Linux: pipes closed on return, Now Playing player in the snapshot, no speech-dispatcher dummy (#912, #913, #915) (#920)\n- Roadmap: #914, #916, #917 (#919)\n- Linux: Listen to PC audio through parec on the default output's monitor (#855)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.6/PhoneBox.ipa",
+          "size": 2062139,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.5",
           "buildVersion": "5",
           "date": "2026-11-29T20:44:18Z",
@@ -72,11 +81,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.5",
-      "versionDate": "2026-11-29T20:44:18Z",
-      "versionDescription": "- Roadmap: screen blackouts with an NVIDIA card (#902) (#906)\n- Scoop and winget manifests for 0.10.1\n- Prepare PhoneBox 0.10.1 (#900)\n- Roadmap: widgets for one orientation only (#897) (#899)\n- Changelog: #878, #883, #885; roadmap: Gentle Shell done (#898)\n- Gentle Shell sessions as their own provider (#883, #860) (#896)\n- Roadmap: #879, #881, #887, #890, #891 (#895)\n- Steam activity nullnull (#878) and compact iPhone pairing layout (#885) (#894)\n- Settings page: work again with the live preview stage saved (#882, #889) (#893)\n- Linux: Now Playing shows and controls the player that is playing, not playerctl's first (#833)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.5/PhoneBox.ipa",
-      "size": 2037513
+      "version": "0.1.0.6",
+      "versionDate": "2026-11-30T08:46:49Z",
+      "versionDescription": "- Settings: Connect Spotify keeps its section open and shows the link and the redirect address (#914, #933) (#934)\n- Scoop and winget manifests for 0.10.2\n- Prepare PhoneBox 0.10.2 (#931)\n- Turkish translation fixes (#926) and MIUI setup steps (#927) (#929)\n- Linux: Spectrum bars through parec (#854) and All apps follow-ups (#888) (#923)\n- Claude Code: answer its questions from the phone (#918, #874) (#925)\n- Windows: ask monitors for brightness only while a brightness widget is shown (#902) (#907)\n- Linux: pipes closed on return, Now Playing player in the snapshot, no speech-dispatcher dummy (#912, #913, #915) (#920)\n- Roadmap: #914, #916, #917 (#919)\n- Linux: Listen to PC audio through parec on the default output's monitor (#855)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.6/PhoneBox.ipa",
+      "size": 2062139
     }
   ],
   "news": []
