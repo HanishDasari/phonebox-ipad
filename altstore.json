@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.7",
+          "buildVersion": "7",
+          "date": "2026-12-01T02:43:08Z",
+          "localizedDescription": "- Roadmap: the settings index (#967) shipped in #1001 (#1002)\n- Settings: a grouped index with one setting open at a time (#967) (#1001)\n- Home Assistant dashboard: an open dashboard stays loaded (#965) (#1000)\n- macOS: the Claude card stays when the Keychain item has no claude.ai sign-in (#994) (#999)\n- Scoop and winget manifests for 0.10.4\n- Prepare PhoneBox 0.10.4 (#993)\n- Now Playing: an Align option, as the Clock has (#992)\n- Slack widget: unread mentions and direct messages on the phone (#901)\n- Roadmap for the 2026-11-30 triage; CHANGELOG for the WSL hooks (#876) (#985)\n- Windows: the network meters skip filter interfaces and WAN Miniports (#968) (#984)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.7/PhoneBox.ipa",
+          "size": 2089223,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.6",
           "buildVersion": "6",
           "date": "2026-11-30T08:46:49Z",
@@ -81,11 +90,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.6",
-      "versionDate": "2026-11-30T08:46:49Z",
-      "versionDescription": "- Settings: Connect Spotify keeps its section open and shows the link and the redirect address (#914, #933) (#934)\n- Scoop and winget manifests for 0.10.2\n- Prepare PhoneBox 0.10.2 (#931)\n- Turkish translation fixes (#926) and MIUI setup steps (#927) (#929)\n- Linux: Spectrum bars through parec (#854) and All apps follow-ups (#888) (#923)\n- Claude Code: answer its questions from the phone (#918, #874) (#925)\n- Windows: ask monitors for brightness only while a brightness widget is shown (#902) (#907)\n- Linux: pipes closed on return, Now Playing player in the snapshot, no speech-dispatcher dummy (#912, #913, #915) (#920)\n- Roadmap: #914, #916, #917 (#919)\n- Linux: Listen to PC audio through parec on the default output's monitor (#855)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.6/PhoneBox.ipa",
-      "size": 2062139
+      "version": "0.1.0.7",
+      "versionDate": "2026-12-01T02:43:08Z",
+      "versionDescription": "- Roadmap: the settings index (#967) shipped in #1001 (#1002)\n- Settings: a grouped index with one setting open at a time (#967) (#1001)\n- Home Assistant dashboard: an open dashboard stays loaded (#965) (#1000)\n- macOS: the Claude card stays when the Keychain item has no claude.ai sign-in (#994) (#999)\n- Scoop and winget manifests for 0.10.4\n- Prepare PhoneBox 0.10.4 (#993)\n- Now Playing: an Align option, as the Clock has (#992)\n- Slack widget: unread mentions and direct messages on the phone (#901)\n- Roadmap for the 2026-11-30 triage; CHANGELOG for the WSL hooks (#876) (#985)\n- Windows: the network meters skip filter interfaces and WAN Miniports (#968) (#984)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.7/PhoneBox.ipa",
+      "size": 2089223
     }
   ],
   "news": []
