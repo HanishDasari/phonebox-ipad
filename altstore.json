@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.8",
+          "buildVersion": "8",
+          "date": "2026-12-02T03:08:45Z",
+          "localizedDescription": "- Roadmap: Bambu Lab printers (#1064), OpenCode Go plan quota (#1066) (#1068)\n- Night mode: the last light reading held back reaches the panel (#1063) (#1067)\n- UI tests: the battery reminder spec runs at midday, outside the default night screen (#1069)\n- Roadmap: TSX symbols in Stocks (#1061) (#1062)\n- Scoop and winget manifests for 0.10.6\n- Prepare PhoneBox 0.10.6 (#1060)\n- Roadmap: an author guide for add-ons (#1057) (#1059)\n- Panel: release the volume drag on lift, so swipes wrap again (#1054) (#1056)\n- Agent memory: Codex rollouts are read a block at a time, and the workstation GC (#1048) (#1053)\n- Antigravity: a signed-in agy on Linux runs without the SSH markers (#1049) (#1052)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.8/PhoneBox.ipa",
+          "size": 2101363,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.7",
           "buildVersion": "7",
           "date": "2026-12-01T02:43:08Z",
@@ -90,11 +99,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.7",
-      "versionDate": "2026-12-01T02:43:08Z",
-      "versionDescription": "- Roadmap: the settings index (#967) shipped in #1001 (#1002)\n- Settings: a grouped index with one setting open at a time (#967) (#1001)\n- Home Assistant dashboard: an open dashboard stays loaded (#965) (#1000)\n- macOS: the Claude card stays when the Keychain item has no claude.ai sign-in (#994) (#999)\n- Scoop and winget manifests for 0.10.4\n- Prepare PhoneBox 0.10.4 (#993)\n- Now Playing: an Align option, as the Clock has (#992)\n- Slack widget: unread mentions and direct messages on the phone (#901)\n- Roadmap for the 2026-11-30 triage; CHANGELOG for the WSL hooks (#876) (#985)\n- Windows: the network meters skip filter interfaces and WAN Miniports (#968) (#984)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.7/PhoneBox.ipa",
-      "size": 2089223
+      "version": "0.1.0.8",
+      "versionDate": "2026-12-02T03:08:45Z",
+      "versionDescription": "- Roadmap: Bambu Lab printers (#1064), OpenCode Go plan quota (#1066) (#1068)\n- Night mode: the last light reading held back reaches the panel (#1063) (#1067)\n- UI tests: the battery reminder spec runs at midday, outside the default night screen (#1069)\n- Roadmap: TSX symbols in Stocks (#1061) (#1062)\n- Scoop and winget manifests for 0.10.6\n- Prepare PhoneBox 0.10.6 (#1060)\n- Roadmap: an author guide for add-ons (#1057) (#1059)\n- Panel: release the volume drag on lift, so swipes wrap again (#1054) (#1056)\n- Agent memory: Codex rollouts are read a block at a time, and the workstation GC (#1048) (#1053)\n- Antigravity: a signed-in agy on Linux runs without the SSH markers (#1049) (#1052)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.8/PhoneBox.ipa",
+      "size": 2101363
     }
   ],
   "news": []
