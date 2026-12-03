@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.9",
+          "buildVersion": "9",
+          "date": "2026-12-03T07:54:16Z",
+          "localizedDescription": "- AI sessions widget: a Layout option, Grid or List, one session per row with room for the whole title (#1147) (#1150)\n- Changelog: a sound for notifications (#1126) (#1149)\n- Optional sound for notifications (#1126) (#1148)\n- Changelog: the WorkBuddy step checklist (#1140) (#1146)\n- AI sessions: the per-step checklist WorkBuddy writes for a chat (#1144)\n- Scoop and winget manifests for 0.10.9\n- Klipper tests: the fake server closes without Stop() first, which binds the port again on macOS (#1143)\n- Release 0.10.9 (#1142)\n- Improve Simplified Chinese widget localization (#1141)\n- Tests: a test HTTP listener that fails to start tries another port (#1139)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.9/PhoneBox.ipa",
+          "size": 2232965,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.8",
           "buildVersion": "8",
           "date": "2026-12-02T03:08:45Z",
@@ -99,11 +108,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.8",
-      "versionDate": "2026-12-02T03:08:45Z",
-      "versionDescription": "- Roadmap: Bambu Lab printers (#1064), OpenCode Go plan quota (#1066) (#1068)\n- Night mode: the last light reading held back reaches the panel (#1063) (#1067)\n- UI tests: the battery reminder spec runs at midday, outside the default night screen (#1069)\n- Roadmap: TSX symbols in Stocks (#1061) (#1062)\n- Scoop and winget manifests for 0.10.6\n- Prepare PhoneBox 0.10.6 (#1060)\n- Roadmap: an author guide for add-ons (#1057) (#1059)\n- Panel: release the volume drag on lift, so swipes wrap again (#1054) (#1056)\n- Agent memory: Codex rollouts are read a block at a time, and the workstation GC (#1048) (#1053)\n- Antigravity: a signed-in agy on Linux runs without the SSH markers (#1049) (#1052)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.8/PhoneBox.ipa",
-      "size": 2101363
+      "version": "0.1.0.9",
+      "versionDate": "2026-12-03T07:54:16Z",
+      "versionDescription": "- AI sessions widget: a Layout option, Grid or List, one session per row with room for the whole title (#1147) (#1150)\n- Changelog: a sound for notifications (#1126) (#1149)\n- Optional sound for notifications (#1126) (#1148)\n- Changelog: the WorkBuddy step checklist (#1140) (#1146)\n- AI sessions: the per-step checklist WorkBuddy writes for a chat (#1144)\n- Scoop and winget manifests for 0.10.9\n- Klipper tests: the fake server closes without Stop() first, which binds the port again on macOS (#1143)\n- Release 0.10.9 (#1142)\n- Improve Simplified Chinese widget localization (#1141)\n- Tests: a test HTTP listener that fails to start tries another port (#1139)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.9/PhoneBox.ipa",
+      "size": 2232965
     }
   ],
   "news": []
