@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-04T21:12:03Z",
+          "localizedDescription": "- Wallpaper: a picture that failed to load at start is loaded again (#1266) (#1267)\n- OctoPrint printer widget (finishes #1265, #1264) (#1269)\n- Roadmap: the Terminal theme (#1268) (#1270)\n- Instrument theme for the phone panel (finishes #1260) (#1262)\n- Checklist: add, rename and remove items from the phone (#1252) (#1261)\n- Quotas: Ollama Cloud usage on the AI quotas card (finishes #1251, #1231) (#1259)\n- Reply card: Claude's message fills the card and opens in full (#1254) (#1257)\n- WebView check: a vendor WebView's version is not the Chromium milestone (#1255) (#1258)\n- Macro help: the page: step in every language (#1248) (#1256)\n- Scoop and winget manifests for 0.10.12",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.11/PhoneBox.ipa",
+          "size": 2335445,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.10",
           "buildVersion": "10",
           "date": "2026-12-04T08:06:16Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.2/PhoneBox.ipa",
           "size": 1937935,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.1",
-          "buildVersion": "1",
-          "date": "2026-11-28T22:54:31Z",
-          "localizedDescription": "Built from PhoneBox commit 2c2bcc5.",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.1/PhoneBox.ipa",
-          "size": 1937933,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.10",
-      "versionDate": "2026-12-04T08:06:16Z",
-      "versionDescription": "- WorkBuddy: Always allow, behind a switch and with a list to forget (finishes #1220) (#1226)\n- Wi-Fi ADB pairing in Settings › Phone connection (finishes #1213) (#1227)\n- WorkBuddy: a usage summary in the session details (finishes #1219) (#1224)\n- macOS: a shortcut to an app shows the icon its Info.plist names (#1218) (#1223)\n- Linux: Vivaldi's temporary cover art file counts as an image file (#1216) (#1217)\n- App drawer widget: the panel phone's own apps (finishes #1202) (#1212)\n- Roadmap: lyrics translation through LibreTranslate (#1206), a tone for each sound (#1210) (#1211)\n- Night clock: fits the screen width too, so an upright phone shows it whole (#1207) (#1209)\n- GitHub widget: read gh's output as UTF-8 (finishes #1205, fixes #1203) (#1208)\n- Photo frame: an optional file name caption (#1193) (#1200)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.10/PhoneBox.ipa",
-      "size": 2297430
+      "version": "0.1.0.11",
+      "versionDate": "2026-12-04T21:12:03Z",
+      "versionDescription": "- Wallpaper: a picture that failed to load at start is loaded again (#1266) (#1267)\n- OctoPrint printer widget (finishes #1265, #1264) (#1269)\n- Roadmap: the Terminal theme (#1268) (#1270)\n- Instrument theme for the phone panel (finishes #1260) (#1262)\n- Checklist: add, rename and remove items from the phone (#1252) (#1261)\n- Quotas: Ollama Cloud usage on the AI quotas card (finishes #1251, #1231) (#1259)\n- Reply card: Claude's message fills the card and opens in full (#1254) (#1257)\n- WebView check: a vendor WebView's version is not the Chromium milestone (#1255) (#1258)\n- Macro help: the page: step in every language (#1248) (#1256)\n- Scoop and winget manifests for 0.10.12",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.11/PhoneBox.ipa",
+      "size": 2335445
     }
   ],
   "news": []
