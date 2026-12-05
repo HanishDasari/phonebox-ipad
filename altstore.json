@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.12",
+          "buildVersion": "12",
+          "date": "2026-12-05T08:06:49Z",
+          "localizedDescription": "- Roadmap: phone app updates over Wi-Fi (#1274) (#1290)\n- Discord: a channel that never answers no longer holds up the others' reads (#1280 follow-up) (#1288)\n- Chime: schedule the tones once the audio output has resumed (finishes #1279) (#1285)\n- Night screen: the Wake button in the night colours, drifting with pixel shift (#1275) (#1282)\n- Terminal theme for the phone panel (finishes #1272, #1268) (#1281)\n- White theme: today's date on a weekend is readable in the calendar (#1289)\n- Discord: how many are in each voice channel of the servers open on the phone (finishes #1280, #1163) (#1286)\n- Roadmap: Kodi (#1278), Home Assistant tap to talk (#1271), Spotify browser (#1283) (#1284)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.12/PhoneBox.ipa",
+          "size": 2505262,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.11",
           "buildVersion": "11",
           "date": "2026-12-04T21:12:03Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.3/PhoneBox.ipa",
           "size": 1988443,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.2",
-          "buildVersion": "2",
-          "date": "2026-11-28T23:05:14Z",
-          "localizedDescription": "Built from PhoneBox commit 2c2bcc5.",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.2/PhoneBox.ipa",
-          "size": 1937935,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.11",
-      "versionDate": "2026-12-04T21:12:03Z",
-      "versionDescription": "- Wallpaper: a picture that failed to load at start is loaded again (#1266) (#1267)\n- OctoPrint printer widget (finishes #1265, #1264) (#1269)\n- Roadmap: the Terminal theme (#1268) (#1270)\n- Instrument theme for the phone panel (finishes #1260) (#1262)\n- Checklist: add, rename and remove items from the phone (#1252) (#1261)\n- Quotas: Ollama Cloud usage on the AI quotas card (finishes #1251, #1231) (#1259)\n- Reply card: Claude's message fills the card and opens in full (#1254) (#1257)\n- WebView check: a vendor WebView's version is not the Chromium milestone (#1255) (#1258)\n- Macro help: the page: step in every language (#1248) (#1256)\n- Scoop and winget manifests for 0.10.12",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.11/PhoneBox.ipa",
-      "size": 2335445
+      "version": "0.1.0.12",
+      "versionDate": "2026-12-05T08:06:49Z",
+      "versionDescription": "- Roadmap: phone app updates over Wi-Fi (#1274) (#1290)\n- Discord: a channel that never answers no longer holds up the others' reads (#1280 follow-up) (#1288)\n- Chime: schedule the tones once the audio output has resumed (finishes #1279) (#1285)\n- Night screen: the Wake button in the night colours, drifting with pixel shift (#1275) (#1282)\n- Terminal theme for the phone panel (finishes #1272, #1268) (#1281)\n- White theme: today's date on a weekend is readable in the calendar (#1289)\n- Discord: how many are in each voice channel of the servers open on the phone (finishes #1280, #1163) (#1286)\n- Roadmap: Kodi (#1278), Home Assistant tap to talk (#1271), Spotify browser (#1283) (#1284)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.12/PhoneBox.ipa",
+      "size": 2505262
     }
   ],
   "news": []
