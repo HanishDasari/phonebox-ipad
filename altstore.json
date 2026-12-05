@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.13",
+          "buildVersion": "13",
+          "date": "2026-12-05T20:44:24Z",
+          "localizedDescription": "- README: list PhoneBox Homelab under Community add-ons (#1312) (#1325)\n- Update the phone app over the paired Wi-Fi link (finishes #1277, #1274) (#1301)\n- Fix macOS media pause state sync on phone home page (#1194)\n- Dictation: type with the phone's keyboard, with a row of keys (#320) (#1310)\n- Pet widget: an animated slime that reacts to touch and to the computer (#1292) (#1316)\n- Spotify: an idle player reads as connected, and a slow switch keeps the playlist (#1283) (#1313)\n- Power controls: choose which buttons are shown (part of #1308) (#1317)\n- Pomodoro: option to start each step with a tap (#1072) (#1318)\n- Scoop and winget manifests for 0.10.13\n- Release 0.10.13 (#1311)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.13/PhoneBox.ipa",
+          "size": 2538742,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.12",
           "buildVersion": "12",
           "date": "2026-12-05T08:06:49Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.4/PhoneBox.ipa",
           "size": 2018268,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.3",
-          "buildVersion": "3",
-          "date": "2026-11-28T23:08:30Z",
-          "localizedDescription": "Built from PhoneBox commit 2c2bcc5.",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.3/PhoneBox.ipa",
-          "size": 1988443,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.12",
-      "versionDate": "2026-12-05T08:06:49Z",
-      "versionDescription": "- Roadmap: phone app updates over Wi-Fi (#1274) (#1290)\n- Discord: a channel that never answers no longer holds up the others' reads (#1280 follow-up) (#1288)\n- Chime: schedule the tones once the audio output has resumed (finishes #1279) (#1285)\n- Night screen: the Wake button in the night colours, drifting with pixel shift (#1275) (#1282)\n- Terminal theme for the phone panel (finishes #1272, #1268) (#1281)\n- White theme: today's date on a weekend is readable in the calendar (#1289)\n- Discord: how many are in each voice channel of the servers open on the phone (finishes #1280, #1163) (#1286)\n- Roadmap: Kodi (#1278), Home Assistant tap to talk (#1271), Spotify browser (#1283) (#1284)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.12/PhoneBox.ipa",
-      "size": 2505262
+      "version": "0.1.0.13",
+      "versionDate": "2026-12-05T20:44:24Z",
+      "versionDescription": "- README: list PhoneBox Homelab under Community add-ons (#1312) (#1325)\n- Update the phone app over the paired Wi-Fi link (finishes #1277, #1274) (#1301)\n- Fix macOS media pause state sync on phone home page (#1194)\n- Dictation: type with the phone's keyboard, with a row of keys (#320) (#1310)\n- Pet widget: an animated slime that reacts to touch and to the computer (#1292) (#1316)\n- Spotify: an idle player reads as connected, and a slow switch keeps the playlist (#1283) (#1313)\n- Power controls: choose which buttons are shown (part of #1308) (#1317)\n- Pomodoro: option to start each step with a tap (#1072) (#1318)\n- Scoop and winget manifests for 0.10.13\n- Release 0.10.13 (#1311)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.13/PhoneBox.ipa",
+      "size": 2538742
     }
   ],
   "news": []
