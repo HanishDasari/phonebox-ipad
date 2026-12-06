@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.15",
+          "buildVersion": "15",
+          "date": "2026-12-06T20:45:33Z",
+          "localizedDescription": "- Merge pull request #1160 from giannf/feature/copilot-integration\n- Merge remote-tracking branch 'origin/main' into pr-1160\n- Merge pull request #1177 from ibrahimiskandar/feat/spectrum-now-playing-source\n- Merge remote-tracking branch 'origin/main' into pr-1177\n- Merge pull request #1175 from ibrahimiskandar/feat/now-playing-player-switching\n- Now Playing: keep player names distinct, guard select rollback, and match swipe permission\n- Now Playing: label the player counter with the translated Up next text\n- Discord: a Soundboard tab in the Side by side layout (#922) (#1352)\n- Merge remote-tracking branch 'origin/main' into pr-1175\n- Now Playing: the volume row sets the playing app's own volume, not th… (#1178)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.15/PhoneBox.ipa",
+          "size": 3428593,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.14",
           "buildVersion": "14",
           "date": "2026-12-06T07:53:02Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.6/PhoneBox.ipa",
           "size": 2062139,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.5",
-          "buildVersion": "5",
-          "date": "2026-11-29T20:44:18Z",
-          "localizedDescription": "- Roadmap: screen blackouts with an NVIDIA card (#902) (#906)\n- Scoop and winget manifests for 0.10.1\n- Prepare PhoneBox 0.10.1 (#900)\n- Roadmap: widgets for one orientation only (#897) (#899)\n- Changelog: #878, #883, #885; roadmap: Gentle Shell done (#898)\n- Gentle Shell sessions as their own provider (#883, #860) (#896)\n- Roadmap: #879, #881, #887, #890, #891 (#895)\n- Steam activity nullnull (#878) and compact iPhone pairing layout (#885) (#894)\n- Settings page: work again with the live preview stage saved (#882, #889) (#893)\n- Linux: Now Playing shows and controls the player that is playing, not playerctl's first (#833)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.5/PhoneBox.ipa",
-          "size": 2037513,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.14",
-      "versionDate": "2026-12-06T07:53:02Z",
-      "versionDescription": "- Website status: a widget and a rule for whether your websites are up (finishes #979) (#1334)\n- README: list PhoneBox FGO under Community add-ons (#1330) (#1333)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.14/PhoneBox.ipa",
-      "size": 2561251
+      "version": "0.1.0.15",
+      "versionDate": "2026-12-06T20:45:33Z",
+      "versionDescription": "- Merge pull request #1160 from giannf/feature/copilot-integration\n- Merge remote-tracking branch 'origin/main' into pr-1160\n- Merge pull request #1177 from ibrahimiskandar/feat/spectrum-now-playing-source\n- Merge remote-tracking branch 'origin/main' into pr-1177\n- Merge pull request #1175 from ibrahimiskandar/feat/now-playing-player-switching\n- Now Playing: keep player names distinct, guard select rollback, and match swipe permission\n- Now Playing: label the player counter with the translated Up next text\n- Discord: a Soundboard tab in the Side by side layout (#922) (#1352)\n- Merge remote-tracking branch 'origin/main' into pr-1175\n- Now Playing: the volume row sets the playing app's own volume, not th… (#1178)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.15/PhoneBox.ipa",
+      "size": 3428593
     }
   ],
   "news": []
