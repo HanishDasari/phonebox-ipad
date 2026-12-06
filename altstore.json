@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.14",
+          "buildVersion": "14",
+          "date": "2026-12-06T07:53:02Z",
+          "localizedDescription": "- Website status: a widget and a rule for whether your websites are up (finishes #979) (#1334)\n- README: list PhoneBox FGO under Community add-ons (#1330) (#1333)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.14/PhoneBox.ipa",
+          "size": 2561251,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.13",
           "buildVersion": "13",
           "date": "2026-12-05T20:44:24Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.5/PhoneBox.ipa",
           "size": 2037513,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.4",
-          "buildVersion": "4",
-          "date": "2026-11-29T07:44:32Z",
-          "localizedDescription": "- Linux: Discord widgets find a Flatpak or Snap Discord's IPC socket (#828)\n- Changelog: #830, #832 and #834 with their authors (#839)\n- Claude Code: reply to a finished turn from the phone (Stop hook) (#830)\n- Linux: Control Deck display brightness on KDE Plasma (org.kde.ScreenBrightness) (#834)\n- Panel: widgets scale with their size on iOS 15 and older WebViews (#832)\n- GitHub widget: tap a pull request to open it on the phone (#825)\n- Roadmap: #824 and the Linux items of #829; MQTT in the agent is done (#831)\n- MQTT: publish actions from the MQTT widget (#732) (#818)\n- Control Deck: a power plan chosen on the phone is shown active at once (#822)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.4/PhoneBox.ipa",
-          "size": 2018268,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.13",
-      "versionDate": "2026-12-05T20:44:24Z",
-      "versionDescription": "- README: list PhoneBox Homelab under Community add-ons (#1312) (#1325)\n- Update the phone app over the paired Wi-Fi link (finishes #1277, #1274) (#1301)\n- Fix macOS media pause state sync on phone home page (#1194)\n- Dictation: type with the phone's keyboard, with a row of keys (#320) (#1310)\n- Pet widget: an animated slime that reacts to touch and to the computer (#1292) (#1316)\n- Spotify: an idle player reads as connected, and a slow switch keeps the playlist (#1283) (#1313)\n- Power controls: choose which buttons are shown (part of #1308) (#1317)\n- Pomodoro: option to start each step with a tap (#1072) (#1318)\n- Scoop and winget manifests for 0.10.13\n- Release 0.10.13 (#1311)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.13/PhoneBox.ipa",
-      "size": 2538742
+      "version": "0.1.0.14",
+      "versionDate": "2026-12-06T07:53:02Z",
+      "versionDescription": "- Website status: a widget and a rule for whether your websites are up (finishes #979) (#1334)\n- README: list PhoneBox FGO under Community add-ons (#1330) (#1333)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.14/PhoneBox.ipa",
+      "size": 2561251
     }
   ],
   "news": []
