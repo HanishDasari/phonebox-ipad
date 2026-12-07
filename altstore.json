@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.16",
+          "buildVersion": "16",
+          "date": "2026-12-07T08:39:04Z",
+          "localizedDescription": "- i18n & UI tests: add panel translations for CPU/GPU details and fix test flakiness\n- UpdateService: clear stale phone APK cache on hash mismatch/IO race\n- Release 0.10.14 (Fixes #1368)\n- Merge PR #1348: Fix CPU hardware details and GPU memory selection\n- Merge branch 'pr-1359' into prep-0.10.14\n- Merge branch 'pr-1363' into prep-0.10.14\n- Merge branches 'pr-1355', 'pr-1356' and 'pr-1362' into prep-0.10.14\n- Merge branch 'main' into fix/android-webview-focus-highlight\n- Merge pull request #1365 from ersinkoc/feat/1335-renderer-recovery\n- Panel: recover from a dead WebView renderer (#1335)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.16/PhoneBox.ipa",
+          "size": 3440744,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.15",
           "buildVersion": "15",
           "date": "2026-12-06T20:45:33Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.7/PhoneBox.ipa",
           "size": 2089223,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.6",
-          "buildVersion": "6",
-          "date": "2026-11-30T08:46:49Z",
-          "localizedDescription": "- Settings: Connect Spotify keeps its section open and shows the link and the redirect address (#914, #933) (#934)\n- Scoop and winget manifests for 0.10.2\n- Prepare PhoneBox 0.10.2 (#931)\n- Turkish translation fixes (#926) and MIUI setup steps (#927) (#929)\n- Linux: Spectrum bars through parec (#854) and All apps follow-ups (#888) (#923)\n- Claude Code: answer its questions from the phone (#918, #874) (#925)\n- Windows: ask monitors for brightness only while a brightness widget is shown (#902) (#907)\n- Linux: pipes closed on return, Now Playing player in the snapshot, no speech-dispatcher dummy (#912, #913, #915) (#920)\n- Roadmap: #914, #916, #917 (#919)\n- Linux: Listen to PC audio through parec on the default output's monitor (#855)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.6/PhoneBox.ipa",
-          "size": 2062139,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.15",
-      "versionDate": "2026-12-06T20:45:33Z",
-      "versionDescription": "- Merge pull request #1160 from giannf/feature/copilot-integration\n- Merge remote-tracking branch 'origin/main' into pr-1160\n- Merge pull request #1177 from ibrahimiskandar/feat/spectrum-now-playing-source\n- Merge remote-tracking branch 'origin/main' into pr-1177\n- Merge pull request #1175 from ibrahimiskandar/feat/now-playing-player-switching\n- Now Playing: keep player names distinct, guard select rollback, and match swipe permission\n- Now Playing: label the player counter with the translated Up next text\n- Discord: a Soundboard tab in the Side by side layout (#922) (#1352)\n- Merge remote-tracking branch 'origin/main' into pr-1175\n- Now Playing: the volume row sets the playing app's own volume, not th… (#1178)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.15/PhoneBox.ipa",
-      "size": 3428593
+      "version": "0.1.0.16",
+      "versionDate": "2026-12-07T08:39:04Z",
+      "versionDescription": "- i18n & UI tests: add panel translations for CPU/GPU details and fix test flakiness\n- UpdateService: clear stale phone APK cache on hash mismatch/IO race\n- Release 0.10.14 (Fixes #1368)\n- Merge PR #1348: Fix CPU hardware details and GPU memory selection\n- Merge branch 'pr-1359' into prep-0.10.14\n- Merge branch 'pr-1363' into prep-0.10.14\n- Merge branches 'pr-1355', 'pr-1356' and 'pr-1362' into prep-0.10.14\n- Merge branch 'main' into fix/android-webview-focus-highlight\n- Merge pull request #1365 from ersinkoc/feat/1335-renderer-recovery\n- Panel: recover from a dead WebView renderer (#1335)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.16/PhoneBox.ipa",
+      "size": 3440744
     }
   ],
   "news": []
