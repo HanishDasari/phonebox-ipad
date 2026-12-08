@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.17",
+          "buildVersion": "17",
+          "date": "2026-12-08T02:21:37Z",
+          "localizedDescription": "- Scoop and winget manifests for 0.10.19\n- Release 0.10.19 (Fixes #1414)\n- Merge branch 'pr-1410' into prep-0.10.19\n- Scoop and winget manifests for 0.10.18\n- Chime only for confirmed Codex turn completions\n- Release 0.10.18 (Fixes #1407, Fixes #1409)\n- Scoop and winget manifests for 0.10.17\n- Release 0.10.17 (#1371, #1403, #1404)\n- Merge branches 'pr-1404', 'pr-1403' and 'pr-1371' into HEAD\n- Recheck changed review logs before filtering",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.17/PhoneBox.ipa",
+          "size": 3460708,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.16",
           "buildVersion": "16",
           "date": "2026-12-07T08:39:04Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.8/PhoneBox.ipa",
           "size": 2101363,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.7",
-          "buildVersion": "7",
-          "date": "2026-12-01T02:43:08Z",
-          "localizedDescription": "- Roadmap: the settings index (#967) shipped in #1001 (#1002)\n- Settings: a grouped index with one setting open at a time (#967) (#1001)\n- Home Assistant dashboard: an open dashboard stays loaded (#965) (#1000)\n- macOS: the Claude card stays when the Keychain item has no claude.ai sign-in (#994) (#999)\n- Scoop and winget manifests for 0.10.4\n- Prepare PhoneBox 0.10.4 (#993)\n- Now Playing: an Align option, as the Clock has (#992)\n- Slack widget: unread mentions and direct messages on the phone (#901)\n- Roadmap for the 2026-11-30 triage; CHANGELOG for the WSL hooks (#876) (#985)\n- Windows: the network meters skip filter interfaces and WAN Miniports (#968) (#984)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.7/PhoneBox.ipa",
-          "size": 2089223,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.16",
-      "versionDate": "2026-12-07T08:39:04Z",
-      "versionDescription": "- i18n & UI tests: add panel translations for CPU/GPU details and fix test flakiness\n- UpdateService: clear stale phone APK cache on hash mismatch/IO race\n- Release 0.10.14 (Fixes #1368)\n- Merge PR #1348: Fix CPU hardware details and GPU memory selection\n- Merge branch 'pr-1359' into prep-0.10.14\n- Merge branch 'pr-1363' into prep-0.10.14\n- Merge branches 'pr-1355', 'pr-1356' and 'pr-1362' into prep-0.10.14\n- Merge branch 'main' into fix/android-webview-focus-highlight\n- Merge pull request #1365 from ersinkoc/feat/1335-renderer-recovery\n- Panel: recover from a dead WebView renderer (#1335)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.16/PhoneBox.ipa",
-      "size": 3440744
+      "version": "0.1.0.17",
+      "versionDate": "2026-12-08T02:21:37Z",
+      "versionDescription": "- Scoop and winget manifests for 0.10.19\n- Release 0.10.19 (Fixes #1414)\n- Merge branch 'pr-1410' into prep-0.10.19\n- Scoop and winget manifests for 0.10.18\n- Chime only for confirmed Codex turn completions\n- Release 0.10.18 (Fixes #1407, Fixes #1409)\n- Scoop and winget manifests for 0.10.17\n- Release 0.10.17 (#1371, #1403, #1404)\n- Merge branches 'pr-1404', 'pr-1403' and 'pr-1371' into HEAD\n- Recheck changed review logs before filtering",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.17/PhoneBox.ipa",
+      "size": 3460708
     }
   ],
   "news": []
