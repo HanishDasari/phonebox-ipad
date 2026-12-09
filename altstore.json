@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.19",
+          "buildVersion": "19",
+          "date": "2026-12-09T11:44:22Z",
+          "localizedDescription": "- WorkBuddy: name chats by their own title, not the folder they were minted under (#1397)\n- Changelog and roadmap: the 2026-12-09 merges (#1494)\n- Computer time: a widget with the time per app, today and over the last 7 days (#1435) (#1478)\n- Run nvidia-smi only while something reads the GPU (#1474) (#1486)\n- Add a configurable OLED pixel shift distance (#1447)\n- Add a Depth theme (#1453)\n- Add an initial value option to Pushed value widgets (#1443)\n- Media: keep the tapped play/pause state until the player catches up (#1427)\n- Community add-ons: the NOX9GO panels (#1470)\n- Record the December 9 PhoneBox issue triage (#1492)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.19/PhoneBox.ipa",
+          "size": 3522092,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.17",
           "buildVersion": "17",
           "date": "2026-12-08T02:21:37Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.9/PhoneBox.ipa",
           "size": 2232965,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.8",
-          "buildVersion": "8",
-          "date": "2026-12-02T03:08:45Z",
-          "localizedDescription": "- Roadmap: Bambu Lab printers (#1064), OpenCode Go plan quota (#1066) (#1068)\n- Night mode: the last light reading held back reaches the panel (#1063) (#1067)\n- UI tests: the battery reminder spec runs at midday, outside the default night screen (#1069)\n- Roadmap: TSX symbols in Stocks (#1061) (#1062)\n- Scoop and winget manifests for 0.10.6\n- Prepare PhoneBox 0.10.6 (#1060)\n- Roadmap: an author guide for add-ons (#1057) (#1059)\n- Panel: release the volume drag on lift, so swipes wrap again (#1054) (#1056)\n- Agent memory: Codex rollouts are read a block at a time, and the workstation GC (#1048) (#1053)\n- Antigravity: a signed-in agy on Linux runs without the SSH markers (#1049) (#1052)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.8/PhoneBox.ipa",
-          "size": 2101363,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.17",
-      "versionDate": "2026-12-08T02:21:37Z",
-      "versionDescription": "- Scoop and winget manifests for 0.10.19\n- Release 0.10.19 (Fixes #1414)\n- Merge branch 'pr-1410' into prep-0.10.19\n- Scoop and winget manifests for 0.10.18\n- Chime only for confirmed Codex turn completions\n- Release 0.10.18 (Fixes #1407, Fixes #1409)\n- Scoop and winget manifests for 0.10.17\n- Release 0.10.17 (#1371, #1403, #1404)\n- Merge branches 'pr-1404', 'pr-1403' and 'pr-1371' into HEAD\n- Recheck changed review logs before filtering",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.17/PhoneBox.ipa",
-      "size": 3460708
+      "version": "0.1.0.19",
+      "versionDate": "2026-12-09T11:44:22Z",
+      "versionDescription": "- WorkBuddy: name chats by their own title, not the folder they were minted under (#1397)\n- Changelog and roadmap: the 2026-12-09 merges (#1494)\n- Computer time: a widget with the time per app, today and over the last 7 days (#1435) (#1478)\n- Run nvidia-smi only while something reads the GPU (#1474) (#1486)\n- Add a configurable OLED pixel shift distance (#1447)\n- Add a Depth theme (#1453)\n- Add an initial value option to Pushed value widgets (#1443)\n- Media: keep the tapped play/pause state until the player catches up (#1427)\n- Community add-ons: the NOX9GO panels (#1470)\n- Record the December 9 PhoneBox issue triage (#1492)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.19/PhoneBox.ipa",
+      "size": 3522092
     }
   ],
   "news": []
