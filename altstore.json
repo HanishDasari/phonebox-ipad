@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.21",
+          "buildVersion": "21",
+          "date": "2026-12-10T23:11:01Z",
+          "localizedDescription": "- Settings: the live preview shows the pictures uploaded for keys (#1540)\n- Uptime: count the time asleep on macOS and Linux, as uptime(1) does (#1450) (#1451)\n- Fix active Codex sessions showing as idle (#1549)\n- Add large Mute and Deafen buttons to Discord current channel (#1445)\n- Media widget: hide the placeholder note over the cover (#1543)\n- iOS: report the iPhone's own battery to the panel (#1508)\n- Panel: give a card whose content collapsed after a tap a fresh layout (#1566)\n- Roadmap: record the 2026-12-10 triage decisions (#1565)\n- Now Playing: show the cover on WebViews without aspect-ratio (#1552) (#1564)\n- Restore uploaded shortcut images after reconnect (#1461)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.21/PhoneBox.ipa",
+          "size": 3573778,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.20",
           "buildVersion": "20",
           "date": "2026-12-10T03:23:07Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.11/PhoneBox.ipa",
           "size": 2335445,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.10",
-          "buildVersion": "10",
-          "date": "2026-12-04T08:06:16Z",
-          "localizedDescription": "- WorkBuddy: Always allow, behind a switch and with a list to forget (finishes #1220) (#1226)\n- Wi-Fi ADB pairing in Settings › Phone connection (finishes #1213) (#1227)\n- WorkBuddy: a usage summary in the session details (finishes #1219) (#1224)\n- macOS: a shortcut to an app shows the icon its Info.plist names (#1218) (#1223)\n- Linux: Vivaldi's temporary cover art file counts as an image file (#1216) (#1217)\n- App drawer widget: the panel phone's own apps (finishes #1202) (#1212)\n- Roadmap: lyrics translation through LibreTranslate (#1206), a tone for each sound (#1210) (#1211)\n- Night clock: fits the screen width too, so an upright phone shows it whole (#1207) (#1209)\n- GitHub widget: read gh's output as UTF-8 (finishes #1205, fixes #1203) (#1208)\n- Photo frame: an optional file name caption (#1193) (#1200)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.10/PhoneBox.ipa",
-          "size": 2297430,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.20",
-      "versionDate": "2026-12-10T03:23:07Z",
-      "versionDescription": "- Shortcuts: an on / off key with no off command runs its own program with the off arguments (#1520)\n- Appearance: choose a custom font installed on the computer (#1496)\n- Use the full session endpoint for US stock charts (#1525)\n- Pause automatic rotation after a Custom HTML touch (#1524)\n- Custom font: a file or Remove also drops an installed font still being read\n- Scoop and winget manifests for 0.11.0\n- Stabilize the audio meter browser fixture\n- Custom font: pick the nearest weight when a family has no Regular, and let the last choice win\n- Custom font: note that an installed font's file is copied to the phone\n- Custom font: choose from the fonts installed on the computer",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.20/PhoneBox.ipa",
-      "size": 3534528
+      "version": "0.1.0.21",
+      "versionDate": "2026-12-10T23:11:01Z",
+      "versionDescription": "- Settings: the live preview shows the pictures uploaded for keys (#1540)\n- Uptime: count the time asleep on macOS and Linux, as uptime(1) does (#1450) (#1451)\n- Fix active Codex sessions showing as idle (#1549)\n- Add large Mute and Deafen buttons to Discord current channel (#1445)\n- Media widget: hide the placeholder note over the cover (#1543)\n- iOS: report the iPhone's own battery to the panel (#1508)\n- Panel: give a card whose content collapsed after a tap a fresh layout (#1566)\n- Roadmap: record the 2026-12-10 triage decisions (#1565)\n- Now Playing: show the cover on WebViews without aspect-ratio (#1552) (#1564)\n- Restore uploaded shortcut images after reconnect (#1461)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.21/PhoneBox.ipa",
+      "size": 3573778
     }
   ],
   "news": []
