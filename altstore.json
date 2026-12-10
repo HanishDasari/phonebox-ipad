@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.20",
+          "buildVersion": "20",
+          "date": "2026-12-10T03:23:07Z",
+          "localizedDescription": "- Shortcuts: an on / off key with no off command runs its own program with the off arguments (#1520)\n- Appearance: choose a custom font installed on the computer (#1496)\n- Use the full session endpoint for US stock charts (#1525)\n- Pause automatic rotation after a Custom HTML touch (#1524)\n- Custom font: a file or Remove also drops an installed font still being read\n- Scoop and winget manifests for 0.11.0\n- Stabilize the audio meter browser fixture\n- Custom font: pick the nearest weight when a family has no Regular, and let the last choice win\n- Custom font: note that an installed font's file is copied to the phone\n- Custom font: choose from the fonts installed on the computer",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.20/PhoneBox.ipa",
+          "size": 3534528,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.19",
           "buildVersion": "19",
           "date": "2026-12-09T11:44:22Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.10/PhoneBox.ipa",
           "size": 2297430,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.9",
-          "buildVersion": "9",
-          "date": "2026-12-03T07:54:16Z",
-          "localizedDescription": "- AI sessions widget: a Layout option, Grid or List, one session per row with room for the whole title (#1147) (#1150)\n- Changelog: a sound for notifications (#1126) (#1149)\n- Optional sound for notifications (#1126) (#1148)\n- Changelog: the WorkBuddy step checklist (#1140) (#1146)\n- AI sessions: the per-step checklist WorkBuddy writes for a chat (#1144)\n- Scoop and winget manifests for 0.10.9\n- Klipper tests: the fake server closes without Stop() first, which binds the port again on macOS (#1143)\n- Release 0.10.9 (#1142)\n- Improve Simplified Chinese widget localization (#1141)\n- Tests: a test HTTP listener that fails to start tries another port (#1139)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.9/PhoneBox.ipa",
-          "size": 2232965,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.19",
-      "versionDate": "2026-12-09T11:44:22Z",
-      "versionDescription": "- WorkBuddy: name chats by their own title, not the folder they were minted under (#1397)\n- Changelog and roadmap: the 2026-12-09 merges (#1494)\n- Computer time: a widget with the time per app, today and over the last 7 days (#1435) (#1478)\n- Run nvidia-smi only while something reads the GPU (#1474) (#1486)\n- Add a configurable OLED pixel shift distance (#1447)\n- Add a Depth theme (#1453)\n- Add an initial value option to Pushed value widgets (#1443)\n- Media: keep the tapped play/pause state until the player catches up (#1427)\n- Community add-ons: the NOX9GO panels (#1470)\n- Record the December 9 PhoneBox issue triage (#1492)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.19/PhoneBox.ipa",
-      "size": 3522092
+      "version": "0.1.0.20",
+      "versionDate": "2026-12-10T03:23:07Z",
+      "versionDescription": "- Shortcuts: an on / off key with no off command runs its own program with the off arguments (#1520)\n- Appearance: choose a custom font installed on the computer (#1496)\n- Use the full session endpoint for US stock charts (#1525)\n- Pause automatic rotation after a Custom HTML touch (#1524)\n- Custom font: a file or Remove also drops an installed font still being read\n- Scoop and winget manifests for 0.11.0\n- Stabilize the audio meter browser fixture\n- Custom font: pick the nearest weight when a family has no Regular, and let the last choice win\n- Custom font: note that an installed font's file is copied to the phone\n- Custom font: choose from the fonts installed on the computer",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.20/PhoneBox.ipa",
+      "size": 3534528
     }
   ],
   "news": []
