@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.22",
+          "buildVersion": "22",
+          "date": "2026-12-11T15:28:02Z",
+          "localizedDescription": "- Cut idle polling: adb reverse checks, adb lookup, nvidia-smi retries, stream frames (#1620) (#1625)\n- Community add-ons: PhoneBox plane radar (#1624) (#1626)\n- Merge pull request #1615 from ersinkoc/batch-core\n- Read Windows network counters in one table query (#1621)\n- Merge remote-tracking branch 'origin/main' into batch-core\n- Merge pull request #1619 from ersinkoc/batch-media\n- Roadmap: #1580, #1616, review follow-ups; #1086 title option shipped (#1617)\n- Discord bar (#1468): no custom text colour where the colour is not behind the text; a test for the artwork field that blocks Save\n- Review fixes on the batch: USB pairing refresh, USB identity, settings reload, one SASL mechanism\n- Now playing (#1572): the first phone reading also sets the shared media; PRIVACY describes the source switch",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.22/PhoneBox.ipa",
+          "size": 3742294,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.21",
           "buildVersion": "21",
           "date": "2026-12-10T23:11:01Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.12/PhoneBox.ipa",
           "size": 2505262,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.11",
-          "buildVersion": "11",
-          "date": "2026-12-04T21:12:03Z",
-          "localizedDescription": "- Wallpaper: a picture that failed to load at start is loaded again (#1266) (#1267)\n- OctoPrint printer widget (finishes #1265, #1264) (#1269)\n- Roadmap: the Terminal theme (#1268) (#1270)\n- Instrument theme for the phone panel (finishes #1260) (#1262)\n- Checklist: add, rename and remove items from the phone (#1252) (#1261)\n- Quotas: Ollama Cloud usage on the AI quotas card (finishes #1251, #1231) (#1259)\n- Reply card: Claude's message fills the card and opens in full (#1254) (#1257)\n- WebView check: a vendor WebView's version is not the Chromium milestone (#1255) (#1258)\n- Macro help: the page: step in every language (#1248) (#1256)\n- Scoop and winget manifests for 0.10.12",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.11/PhoneBox.ipa",
-          "size": 2335445,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.21",
-      "versionDate": "2026-12-10T23:11:01Z",
-      "versionDescription": "- Settings: the live preview shows the pictures uploaded for keys (#1540)\n- Uptime: count the time asleep on macOS and Linux, as uptime(1) does (#1450) (#1451)\n- Fix active Codex sessions showing as idle (#1549)\n- Add large Mute and Deafen buttons to Discord current channel (#1445)\n- Media widget: hide the placeholder note over the cover (#1543)\n- iOS: report the iPhone's own battery to the panel (#1508)\n- Panel: give a card whose content collapsed after a tap a fresh layout (#1566)\n- Roadmap: record the 2026-12-10 triage decisions (#1565)\n- Now Playing: show the cover on WebViews without aspect-ratio (#1552) (#1564)\n- Restore uploaded shortcut images after reconnect (#1461)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.21/PhoneBox.ipa",
-      "size": 3573778
+      "version": "0.1.0.22",
+      "versionDate": "2026-12-11T15:28:02Z",
+      "versionDescription": "- Cut idle polling: adb reverse checks, adb lookup, nvidia-smi retries, stream frames (#1620) (#1625)\n- Community add-ons: PhoneBox plane radar (#1624) (#1626)\n- Merge pull request #1615 from ersinkoc/batch-core\n- Read Windows network counters in one table query (#1621)\n- Merge remote-tracking branch 'origin/main' into batch-core\n- Merge pull request #1619 from ersinkoc/batch-media\n- Roadmap: #1580, #1616, review follow-ups; #1086 title option shipped (#1617)\n- Discord bar (#1468): no custom text colour where the colour is not behind the text; a test for the artwork field that blocks Save\n- Review fixes on the batch: USB pairing refresh, USB identity, settings reload, one SASL mechanism\n- Now playing (#1572): the first phone reading also sets the shared media; PRIVACY describes the source switch",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.22/PhoneBox.ipa",
+      "size": 3742294
     }
   ],
   "news": []
