@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.23",
+          "buildVersion": "23",
+          "date": "2026-12-12T09:48:51Z",
+          "localizedDescription": "- UI tests: stop pc-look, HA voice and spectrum failing on main (#1641)\n- Roadmap: #1631 review follow-ups (#1636)\n- Camera widget: tap to enlarge one camera (#1628) (#1631)\n- Roadmap: add #1630 disk metrics and #1633 Linux freeze (#1635)\n- Persian strings for the computer icon and colour picker (#1632)\n- Widgets: offer OpenCode in the Providers lists (#1613) (#1623)\n- Make the overview's computer switcher larger, with an icon and colour per computer (#1629)\n- Merge pull request #1607 from ersinkoc/finish-1534\n- Roadmap: batch follow-ups and #1622 (#1627)\n- Merge pull request #1614 from ersinkoc/batch-ai",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.23/PhoneBox.ipa",
+          "size": 3886505,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.22",
           "buildVersion": "22",
           "date": "2026-12-11T15:28:02Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.13/PhoneBox.ipa",
           "size": 2538742,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.12",
-          "buildVersion": "12",
-          "date": "2026-12-05T08:06:49Z",
-          "localizedDescription": "- Roadmap: phone app updates over Wi-Fi (#1274) (#1290)\n- Discord: a channel that never answers no longer holds up the others' reads (#1280 follow-up) (#1288)\n- Chime: schedule the tones once the audio output has resumed (finishes #1279) (#1285)\n- Night screen: the Wake button in the night colours, drifting with pixel shift (#1275) (#1282)\n- Terminal theme for the phone panel (finishes #1272, #1268) (#1281)\n- White theme: today's date on a weekend is readable in the calendar (#1289)\n- Discord: how many are in each voice channel of the servers open on the phone (finishes #1280, #1163) (#1286)\n- Roadmap: Kodi (#1278), Home Assistant tap to talk (#1271), Spotify browser (#1283) (#1284)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.12/PhoneBox.ipa",
-          "size": 2505262,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.22",
-      "versionDate": "2026-12-11T15:28:02Z",
-      "versionDescription": "- Cut idle polling: adb reverse checks, adb lookup, nvidia-smi retries, stream frames (#1620) (#1625)\n- Community add-ons: PhoneBox plane radar (#1624) (#1626)\n- Merge pull request #1615 from ersinkoc/batch-core\n- Read Windows network counters in one table query (#1621)\n- Merge remote-tracking branch 'origin/main' into batch-core\n- Merge pull request #1619 from ersinkoc/batch-media\n- Roadmap: #1580, #1616, review follow-ups; #1086 title option shipped (#1617)\n- Discord bar (#1468): no custom text colour where the colour is not behind the text; a test for the artwork field that blocks Save\n- Review fixes on the batch: USB pairing refresh, USB identity, settings reload, one SASL mechanism\n- Now playing (#1572): the first phone reading also sets the shared media; PRIVACY describes the source switch",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.22/PhoneBox.ipa",
-      "size": 3742294
+      "version": "0.1.0.23",
+      "versionDate": "2026-12-12T09:48:51Z",
+      "versionDescription": "- UI tests: stop pc-look, HA voice and spectrum failing on main (#1641)\n- Roadmap: #1631 review follow-ups (#1636)\n- Camera widget: tap to enlarge one camera (#1628) (#1631)\n- Roadmap: add #1630 disk metrics and #1633 Linux freeze (#1635)\n- Persian strings for the computer icon and colour picker (#1632)\n- Widgets: offer OpenCode in the Providers lists (#1613) (#1623)\n- Make the overview's computer switcher larger, with an icon and colour per computer (#1629)\n- Merge pull request #1607 from ersinkoc/finish-1534\n- Roadmap: batch follow-ups and #1622 (#1627)\n- Merge pull request #1614 from ersinkoc/batch-ai",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.23/PhoneBox.ipa",
+      "size": 3886505
     }
   ],
   "news": []
