@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.25",
+          "buildVersion": "25",
+          "date": "2026-12-13T21:59:01Z",
+          "localizedDescription": "- Plugins, stage 2: the Settings screen to install, review and remove plugins (#40) (#1669)\n- Android: stop GPU-driver crash loops with a safe graphics mode (#1674)\n- Choosing the phone: names, one entry per phone, versions, missing-phone warning (#951) (#1675)\n- Pairing without a camera: paste a pairing link (#988) (#1667)\n- Scoop and winget manifests for 0.11.2\n- Release 0.11.2: versions, changelog and roadmap follow-ups (#1665)\n- Browser panel: open the panel in any browser over Wi-Fi/Tailscale, add to home screen (#41) (#1656)\n- Tests: stop a timing flake in the Windows session retry test (#1664)\n- CI: cache the Robolectric runtime and retry the Android unit-test step once (#1663)\n- Listen to PC audio: keep playing on other pages (opt-in) (#1661)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.25/PhoneBox.ipa",
+          "size": 4305815,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.24",
           "buildVersion": "24",
           "date": "2026-12-13T04:45:50Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.15/PhoneBox.ipa",
           "size": 3428593,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.14",
-          "buildVersion": "14",
-          "date": "2026-12-06T07:53:02Z",
-          "localizedDescription": "- Website status: a widget and a rule for whether your websites are up (finishes #979) (#1334)\n- README: list PhoneBox FGO under Community add-ons (#1330) (#1333)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.14/PhoneBox.ipa",
-          "size": 2561251,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.24",
-      "versionDate": "2026-12-13T04:45:50Z",
-      "versionDescription": "- Rules: not, all/any, hold after the condition ends, release threshold and stale values (#943, #242) (#1654)\n- Fix clipped readings and overlapping meters in GPU details (#1648)\n- docs: PhoneBox CYD add-on row: other computers over the Wi-Fi port (#1643)\n- Scoop and winget manifests for 0.11.1\n- Release 0.11.1 (#1642)\n- Add light and dark mode to the settings page and the phone panel (#1369) (#1639)\n- Phone queue widget: the phone's music app's play queue, tap to play (#1638) (#1640)\n- Fix clipped readings and bar spacing in Device batteries (#1637)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.24/PhoneBox.ipa",
-      "size": 3907563
+      "version": "0.1.0.25",
+      "versionDate": "2026-12-13T21:59:01Z",
+      "versionDescription": "- Plugins, stage 2: the Settings screen to install, review and remove plugins (#40) (#1669)\n- Android: stop GPU-driver crash loops with a safe graphics mode (#1674)\n- Choosing the phone: names, one entry per phone, versions, missing-phone warning (#951) (#1675)\n- Pairing without a camera: paste a pairing link (#988) (#1667)\n- Scoop and winget manifests for 0.11.2\n- Release 0.11.2: versions, changelog and roadmap follow-ups (#1665)\n- Browser panel: open the panel in any browser over Wi-Fi/Tailscale, add to home screen (#41) (#1656)\n- Tests: stop a timing flake in the Windows session retry test (#1664)\n- CI: cache the Robolectric runtime and retry the Android unit-test step once (#1663)\n- Listen to PC audio: keep playing on other pages (opt-in) (#1661)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.25/PhoneBox.ipa",
+      "size": 4305815
     }
   ],
   "news": []
