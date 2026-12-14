@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.26",
+          "buildVersion": "26",
+          "date": "2026-12-14T14:35:22Z",
+          "localizedDescription": "- Antigravity quota: read agy 1.5.22+ through its usage subcommand (#1683) (#1688)\n- ROADMAP: December 14 triage (in-progress contributions, accepted features, waiting on reports, review follow-ups) (#1698)\n- Keep highlighted synced lyrics inside the list in LTR and RTL (#1670)\n- WorkBuddy: report a quiet session's heartbeat as an age, not a verdict (#1695)\n- Add a Second brain template page (#1672)\n- Linux: start adb server in its own systemd scope (#1676)\n- Rules: a sentence under each rule, calendar-event and phone-battery conditions (#943, #982) (#1680)\n- Settings: a better widget list (word search, categories, recently used, drop on the canvas) (#1681)\n- Settings redesign: analysis and a staged plan (#1679)\n- Scoop and winget manifests for 0.11.3",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.26/PhoneBox.ipa",
+          "size": 4341066,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.25",
           "buildVersion": "25",
           "date": "2026-12-13T21:59:01Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.16/PhoneBox.ipa",
           "size": 3440744,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.15",
-          "buildVersion": "15",
-          "date": "2026-12-06T20:45:33Z",
-          "localizedDescription": "- Merge pull request #1160 from giannf/feature/copilot-integration\n- Merge remote-tracking branch 'origin/main' into pr-1160\n- Merge pull request #1177 from ibrahimiskandar/feat/spectrum-now-playing-source\n- Merge remote-tracking branch 'origin/main' into pr-1177\n- Merge pull request #1175 from ibrahimiskandar/feat/now-playing-player-switching\n- Now Playing: keep player names distinct, guard select rollback, and match swipe permission\n- Now Playing: label the player counter with the translated Up next text\n- Discord: a Soundboard tab in the Side by side layout (#922) (#1352)\n- Merge remote-tracking branch 'origin/main' into pr-1175\n- Now Playing: the volume row sets the playing app's own volume, not th… (#1178)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.15/PhoneBox.ipa",
-          "size": 3428593,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.25",
-      "versionDate": "2026-12-13T21:59:01Z",
-      "versionDescription": "- Plugins, stage 2: the Settings screen to install, review and remove plugins (#40) (#1669)\n- Android: stop GPU-driver crash loops with a safe graphics mode (#1674)\n- Choosing the phone: names, one entry per phone, versions, missing-phone warning (#951) (#1675)\n- Pairing without a camera: paste a pairing link (#988) (#1667)\n- Scoop and winget manifests for 0.11.2\n- Release 0.11.2: versions, changelog and roadmap follow-ups (#1665)\n- Browser panel: open the panel in any browser over Wi-Fi/Tailscale, add to home screen (#41) (#1656)\n- Tests: stop a timing flake in the Windows session retry test (#1664)\n- CI: cache the Robolectric runtime and retry the Android unit-test step once (#1663)\n- Listen to PC audio: keep playing on other pages (opt-in) (#1661)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.25/PhoneBox.ipa",
-      "size": 4305815
+      "version": "0.1.0.26",
+      "versionDate": "2026-12-14T14:35:22Z",
+      "versionDescription": "- Antigravity quota: read agy 1.5.22+ through its usage subcommand (#1683) (#1688)\n- ROADMAP: December 14 triage (in-progress contributions, accepted features, waiting on reports, review follow-ups) (#1698)\n- Keep highlighted synced lyrics inside the list in LTR and RTL (#1670)\n- WorkBuddy: report a quiet session's heartbeat as an age, not a verdict (#1695)\n- Add a Second brain template page (#1672)\n- Linux: start adb server in its own systemd scope (#1676)\n- Rules: a sentence under each rule, calendar-event and phone-battery conditions (#943, #982) (#1680)\n- Settings: a better widget list (word search, categories, recently used, drop on the canvas) (#1681)\n- Settings redesign: analysis and a staged plan (#1679)\n- Scoop and winget manifests for 0.11.3",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.26/PhoneBox.ipa",
+      "size": 4341066
     }
   ],
   "news": []
