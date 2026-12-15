@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.27",
+          "buildVersion": "27",
+          "date": "2026-12-15T14:19:20Z",
+          "localizedDescription": "- Linux: no unhandled exception when the agent stops (#1745)\n- Do not start Listen playback in the settings preview (#1742)\n- Keep successful web demo requests out of the UI test logs (#1748)\n- Shard browser tests and verify full coverage behind the required UI check (#1750)\n- Add a Blinking colon option to the Clock widget (#1706)\n- Device batteries: AULA and AJAZZ wireless keyboards on their 2.4 GHz dongle (#1708)\n- Scoop and winget manifests for 0.11.4\n- Release 0.11.4: versions, changelog and roadmap follow-ups (#1732)\n- Settings: the layout editor puts the canvas first (stage 3 of the Settings redesign) (#1725)\n- Discord: a stop while Discord is silent is a cancellation, not a failed background service (#1719) (#1723)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.27/PhoneBox.ipa",
+          "size": 4390261,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.26",
           "buildVersion": "26",
           "date": "2026-12-14T14:35:22Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.17/PhoneBox.ipa",
           "size": 3460708,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.16",
-          "buildVersion": "16",
-          "date": "2026-12-07T08:39:04Z",
-          "localizedDescription": "- i18n & UI tests: add panel translations for CPU/GPU details and fix test flakiness\n- UpdateService: clear stale phone APK cache on hash mismatch/IO race\n- Release 0.10.14 (Fixes #1368)\n- Merge PR #1348: Fix CPU hardware details and GPU memory selection\n- Merge branch 'pr-1359' into prep-0.10.14\n- Merge branch 'pr-1363' into prep-0.10.14\n- Merge branches 'pr-1355', 'pr-1356' and 'pr-1362' into prep-0.10.14\n- Merge branch 'main' into fix/android-webview-focus-highlight\n- Merge pull request #1365 from ersinkoc/feat/1335-renderer-recovery\n- Panel: recover from a dead WebView renderer (#1335)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.16/PhoneBox.ipa",
-          "size": 3440744,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.26",
-      "versionDate": "2026-12-14T14:35:22Z",
-      "versionDescription": "- Antigravity quota: read agy 1.5.22+ through its usage subcommand (#1683) (#1688)\n- ROADMAP: December 14 triage (in-progress contributions, accepted features, waiting on reports, review follow-ups) (#1698)\n- Keep highlighted synced lyrics inside the list in LTR and RTL (#1670)\n- WorkBuddy: report a quiet session's heartbeat as an age, not a verdict (#1695)\n- Add a Second brain template page (#1672)\n- Linux: start adb server in its own systemd scope (#1676)\n- Rules: a sentence under each rule, calendar-event and phone-battery conditions (#943, #982) (#1680)\n- Settings: a better widget list (word search, categories, recently used, drop on the canvas) (#1681)\n- Settings redesign: analysis and a staged plan (#1679)\n- Scoop and winget manifests for 0.11.3",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.26/PhoneBox.ipa",
-      "size": 4341066
+      "version": "0.1.0.27",
+      "versionDate": "2026-12-15T14:19:20Z",
+      "versionDescription": "- Linux: no unhandled exception when the agent stops (#1745)\n- Do not start Listen playback in the settings preview (#1742)\n- Keep successful web demo requests out of the UI test logs (#1748)\n- Shard browser tests and verify full coverage behind the required UI check (#1750)\n- Add a Blinking colon option to the Clock widget (#1706)\n- Device batteries: AULA and AJAZZ wireless keyboards on their 2.4 GHz dongle (#1708)\n- Scoop and winget manifests for 0.11.4\n- Release 0.11.4: versions, changelog and roadmap follow-ups (#1732)\n- Settings: the layout editor puts the canvas first (stage 3 of the Settings redesign) (#1725)\n- Discord: a stop while Discord is silent is a cancellation, not a failed background service (#1719) (#1723)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.27/PhoneBox.ipa",
+      "size": 4390261
     }
   ],
   "news": []
