@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.29",
+          "buildVersion": "29",
+          "date": "2026-12-16T21:27:23Z",
+          "localizedDescription": "- Quota reader: the address is read per pass and counts in the refusal window; docs follow the built spec (#1842)\n- Quota: one shared reader for the key-read providers (step 2 of the quota architecture) (#1837)\n- Docs: follow-ups of merged pull requests, quota series progress (#1836)\n- Roadmap: widgets that give their space back, resize cards on the phone (#1830, #1831) (#1833)\n- Changelog: Listen silence on Linux, extra quota accounts, quota List layout (#1727, #1711, #1716) (#1832)\n- Add a List layout to the AI quotas and CodexBar widgets (#1716)\n- Add the other accounts of the plans that are read with an API key (#1711)\n- Listen to PC audio (Linux): silence computer speakers while listening (#1727)\n- Roadmap: Linux lock follow, Now playing app filter, cold-start phone recovery (#1828)\n- Antigravity quota on Linux: accept an unlocked sign-in in the default Secret Service collection (#1823) (#1827)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.29/PhoneBox.ipa",
+          "size": 4465213,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.28",
           "buildVersion": "28",
           "date": "2026-12-16T08:44:50Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.20/PhoneBox.ipa",
           "size": 3534528,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.19",
-          "buildVersion": "19",
-          "date": "2026-12-09T11:44:22Z",
-          "localizedDescription": "- WorkBuddy: name chats by their own title, not the folder they were minted under (#1397)\n- Changelog and roadmap: the 2026-12-09 merges (#1494)\n- Computer time: a widget with the time per app, today and over the last 7 days (#1435) (#1478)\n- Run nvidia-smi only while something reads the GPU (#1474) (#1486)\n- Add a configurable OLED pixel shift distance (#1447)\n- Add a Depth theme (#1453)\n- Add an initial value option to Pushed value widgets (#1443)\n- Media: keep the tapped play/pause state until the player catches up (#1427)\n- Community add-ons: the NOX9GO panels (#1470)\n- Record the December 9 PhoneBox issue triage (#1492)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.19/PhoneBox.ipa",
-          "size": 3522092,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.28",
-      "versionDate": "2026-12-16T08:44:50Z",
-      "versionDescription": "- Roadmap: only the changed push key into a Custom HTML frame (#1793) and two more flaky tests (#1798)\n- Scoop and winget manifests for 0.11.6\n- Release 0.11.6 (#1796)\n- Changelog and roadmap for Audio devices, output icons, Win-CodexBar CLI, Codex MCP setup and Now playing without polling (#1795)\n- LlamaSwap monitor test: a pending stream stopped by the refresh may end quietly or by cancellation (#1792)\n- Quotas: support Win-CodexBar CLI output and discovery (#1721)\n- Add optional per-device icons to Output selection (#1784)\n- Manage Codex MCP registration from PhoneBox Settings on Windows (#1789)\n- Linux: read Now playing when playerctl --follow reports a change, not every second (#1787)\n- Audio devices card: output and microphone selection in one widget (#1734)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.28/PhoneBox.ipa",
-      "size": 4445103
+      "version": "0.1.0.29",
+      "versionDate": "2026-12-16T21:27:23Z",
+      "versionDescription": "- Quota reader: the address is read per pass and counts in the refusal window; docs follow the built spec (#1842)\n- Quota: one shared reader for the key-read providers (step 2 of the quota architecture) (#1837)\n- Docs: follow-ups of merged pull requests, quota series progress (#1836)\n- Roadmap: widgets that give their space back, resize cards on the phone (#1830, #1831) (#1833)\n- Changelog: Listen silence on Linux, extra quota accounts, quota List layout (#1727, #1711, #1716) (#1832)\n- Add a List layout to the AI quotas and CodexBar widgets (#1716)\n- Add the other accounts of the plans that are read with an API key (#1711)\n- Listen to PC audio (Linux): silence computer speakers while listening (#1727)\n- Roadmap: Linux lock follow, Now playing app filter, cold-start phone recovery (#1828)\n- Antigravity quota on Linux: accept an unlocked sign-in in the default Secret Service collection (#1823) (#1827)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.29/PhoneBox.ipa",
+      "size": 4465213
     }
   ],
   "news": []
