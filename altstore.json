@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.28",
+          "buildVersion": "28",
+          "date": "2026-12-16T08:44:50Z",
+          "localizedDescription": "- Roadmap: only the changed push key into a Custom HTML frame (#1793) and two more flaky tests (#1798)\n- Scoop and winget manifests for 0.11.6\n- Release 0.11.6 (#1796)\n- Changelog and roadmap for Audio devices, output icons, Win-CodexBar CLI, Codex MCP setup and Now playing without polling (#1795)\n- LlamaSwap monitor test: a pending stream stopped by the refresh may end quietly or by cancellation (#1792)\n- Quotas: support Win-CodexBar CLI output and discovery (#1721)\n- Add optional per-device icons to Output selection (#1784)\n- Manage Codex MCP registration from PhoneBox Settings on Windows (#1789)\n- Linux: read Now playing when playerctl --follow reports a change, not every second (#1787)\n- Audio devices card: output and microphone selection in one widget (#1734)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.28/PhoneBox.ipa",
+          "size": 4445103,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.27",
           "buildVersion": "27",
           "date": "2026-12-15T14:19:20Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.19/PhoneBox.ipa",
           "size": 3522092,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.17",
-          "buildVersion": "17",
-          "date": "2026-12-08T02:21:37Z",
-          "localizedDescription": "- Scoop and winget manifests for 0.10.19\n- Release 0.10.19 (Fixes #1414)\n- Merge branch 'pr-1410' into prep-0.10.19\n- Scoop and winget manifests for 0.10.18\n- Chime only for confirmed Codex turn completions\n- Release 0.10.18 (Fixes #1407, Fixes #1409)\n- Scoop and winget manifests for 0.10.17\n- Release 0.10.17 (#1371, #1403, #1404)\n- Merge branches 'pr-1404', 'pr-1403' and 'pr-1371' into HEAD\n- Recheck changed review logs before filtering",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.17/PhoneBox.ipa",
-          "size": 3460708,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.27",
-      "versionDate": "2026-12-15T14:19:20Z",
-      "versionDescription": "- Linux: no unhandled exception when the agent stops (#1745)\n- Do not start Listen playback in the settings preview (#1742)\n- Keep successful web demo requests out of the UI test logs (#1748)\n- Shard browser tests and verify full coverage behind the required UI check (#1750)\n- Add a Blinking colon option to the Clock widget (#1706)\n- Device batteries: AULA and AJAZZ wireless keyboards on their 2.4 GHz dongle (#1708)\n- Scoop and winget manifests for 0.11.4\n- Release 0.11.4: versions, changelog and roadmap follow-ups (#1732)\n- Settings: the layout editor puts the canvas first (stage 3 of the Settings redesign) (#1725)\n- Discord: a stop while Discord is silent is a cancellation, not a failed background service (#1719) (#1723)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.27/PhoneBox.ipa",
-      "size": 4390261
+      "version": "0.1.0.28",
+      "versionDate": "2026-12-16T08:44:50Z",
+      "versionDescription": "- Roadmap: only the changed push key into a Custom HTML frame (#1793) and two more flaky tests (#1798)\n- Scoop and winget manifests for 0.11.6\n- Release 0.11.6 (#1796)\n- Changelog and roadmap for Audio devices, output icons, Win-CodexBar CLI, Codex MCP setup and Now playing without polling (#1795)\n- LlamaSwap monitor test: a pending stream stopped by the refresh may end quietly or by cancellation (#1792)\n- Quotas: support Win-CodexBar CLI output and discovery (#1721)\n- Add optional per-device icons to Output selection (#1784)\n- Manage Codex MCP registration from PhoneBox Settings on Windows (#1789)\n- Linux: read Now playing when playerctl --follow reports a change, not every second (#1787)\n- Audio devices card: output and microphone selection in one widget (#1734)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.28/PhoneBox.ipa",
+      "size": 4445103
     }
   ],
   "news": []
