@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.30",
+          "buildVersion": "30",
+          "date": "2026-12-17T06:12:49Z",
+          "localizedDescription": "- Roadmap: swipe distance to turn the page (#1875) (#1876)\n- Album art tint: clear the colours at once below Vivid while a cover loads, and label the Display select (#1853 follow-up) (#1872)\n- Roadmap: per-key refusal records and empty keys from Apply JSON (#1874)\n- Add the Kimi for Coding quota (#1871)\n- UI tests: fix the clock in the album tint page-level test (it failed at night) (#1873)\n- Codex: extra Codex profiles, one codex@<label> quota card each, sessions marked (#633) (#1744)\n- Roadmap: shared reader parked reading, the settings backup and the translations page (#1870)\n- Add the OpenCode Go plan usage (#1867)\n- Album art tint: Vivid and Immersive levels with the cover's colours, and a level per page (#1802) (#1853)\n- Browser panel: read the pushed values, so Push value and Custom HTML widgets show them (#1868)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.30/PhoneBox.ipa",
+          "size": 4604452,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.29",
           "buildVersion": "29",
           "date": "2026-12-16T21:27:23Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.21/PhoneBox.ipa",
           "size": 3573778,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.20",
-          "buildVersion": "20",
-          "date": "2026-12-10T03:23:07Z",
-          "localizedDescription": "- Shortcuts: an on / off key with no off command runs its own program with the off arguments (#1520)\n- Appearance: choose a custom font installed on the computer (#1496)\n- Use the full session endpoint for US stock charts (#1525)\n- Pause automatic rotation after a Custom HTML touch (#1524)\n- Custom font: a file or Remove also drops an installed font still being read\n- Scoop and winget manifests for 0.11.0\n- Stabilize the audio meter browser fixture\n- Custom font: pick the nearest weight when a family has no Regular, and let the last choice win\n- Custom font: note that an installed font's file is copied to the phone\n- Custom font: choose from the fonts installed on the computer",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.20/PhoneBox.ipa",
-          "size": 3534528,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.29",
-      "versionDate": "2026-12-16T21:27:23Z",
-      "versionDescription": "- Quota reader: the address is read per pass and counts in the refusal window; docs follow the built spec (#1842)\n- Quota: one shared reader for the key-read providers (step 2 of the quota architecture) (#1837)\n- Docs: follow-ups of merged pull requests, quota series progress (#1836)\n- Roadmap: widgets that give their space back, resize cards on the phone (#1830, #1831) (#1833)\n- Changelog: Listen silence on Linux, extra quota accounts, quota List layout (#1727, #1711, #1716) (#1832)\n- Add a List layout to the AI quotas and CodexBar widgets (#1716)\n- Add the other accounts of the plans that are read with an API key (#1711)\n- Listen to PC audio (Linux): silence computer speakers while listening (#1727)\n- Roadmap: Linux lock follow, Now playing app filter, cold-start phone recovery (#1828)\n- Antigravity quota on Linux: accept an unlocked sign-in in the default Secret Service collection (#1823) (#1827)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.29/PhoneBox.ipa",
-      "size": 4465213
+      "version": "0.1.0.30",
+      "versionDate": "2026-12-17T06:12:49Z",
+      "versionDescription": "- Roadmap: swipe distance to turn the page (#1875) (#1876)\n- Album art tint: clear the colours at once below Vivid while a cover loads, and label the Display select (#1853 follow-up) (#1872)\n- Roadmap: per-key refusal records and empty keys from Apply JSON (#1874)\n- Add the Kimi for Coding quota (#1871)\n- UI tests: fix the clock in the album tint page-level test (it failed at night) (#1873)\n- Codex: extra Codex profiles, one codex@<label> quota card each, sessions marked (#633) (#1744)\n- Roadmap: shared reader parked reading, the settings backup and the translations page (#1870)\n- Add the OpenCode Go plan usage (#1867)\n- Album art tint: Vivid and Immersive levels with the cover's colours, and a level per page (#1802) (#1853)\n- Browser panel: read the pushed values, so Push value and Custom HTML widgets show them (#1868)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.30/PhoneBox.ipa",
+      "size": 4604452
     }
   ],
   "news": []
