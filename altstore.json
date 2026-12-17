@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.32",
+          "buildVersion": "32",
+          "date": "2026-12-17T22:19:49Z",
+          "localizedDescription": "- Scoop and winget manifests for 0.11.7\n- Tests: the screens slack test proves nothing once the runner stalls past the slack (#1948)\n- Release 0.11.7 (#1944)\n- Roadmap: Linux packages, cold-start USB script, video full screen, approval card size, one-option writes (#1942)\n- Pages editor: a widget that fits only the page's own upright layout goes there, left off landscape (#1939) (#1941)\n- Windows: one key turns the screens off and back on (builtin:screens) (#1905)\n- Translations: remove 64 strings the code no longer uses (#1929)\n- Widget catalog: the selected category stays readable while the pointer is on it (#1933)\n- Settings header: labelled pickers, unsaved text on narrow windows, sticky on phones (#1917)\n- Home template: Now playing with Synced lyrics, Memory and disks with Notifications, both hiding when empty (#1916)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.32/PhoneBox.ipa",
+          "size": 4589861,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.31",
           "buildVersion": "31",
           "date": "2026-12-17T13:32:24Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.23/PhoneBox.ipa",
           "size": 3886505,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.22",
-          "buildVersion": "22",
-          "date": "2026-12-11T15:28:02Z",
-          "localizedDescription": "- Cut idle polling: adb reverse checks, adb lookup, nvidia-smi retries, stream frames (#1620) (#1625)\n- Community add-ons: PhoneBox plane radar (#1624) (#1626)\n- Merge pull request #1615 from ersinkoc/batch-core\n- Read Windows network counters in one table query (#1621)\n- Merge remote-tracking branch 'origin/main' into batch-core\n- Merge pull request #1619 from ersinkoc/batch-media\n- Roadmap: #1580, #1616, review follow-ups; #1086 title option shipped (#1617)\n- Discord bar (#1468): no custom text colour where the colour is not behind the text; a test for the artwork field that blocks Save\n- Review fixes on the batch: USB pairing refresh, USB identity, settings reload, one SASL mechanism\n- Now playing (#1572): the first phone reading also sets the shared media; PRIVACY describes the source switch",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.22/PhoneBox.ipa",
-          "size": 3742294,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.31",
-      "versionDate": "2026-12-17T13:32:24Z",
-      "versionDescription": "- Korean: fix mistranslated time phrases and sensor labels (#1892)\n- Display: Swipe to turn the page (Off, Short, Normal, Long) (#1879)\n- Roadmap: disk used space and computer battery as metrics, GitHub Copilot in AI quotas (#1884, #1885, #1886) (#1889)\n- Spotify sign-in: say why Spotify refused it, in the log and on the callback page (#1887) (#1888)\n- Add a per-widget option to hide the Agenda end time (#1882)\n- Resize on the phone: edit mode draws the saved layout (#1878)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.31/PhoneBox.ipa",
-      "size": 4614241
+      "version": "0.1.0.32",
+      "versionDate": "2026-12-17T22:19:49Z",
+      "versionDescription": "- Scoop and winget manifests for 0.11.7\n- Tests: the screens slack test proves nothing once the runner stalls past the slack (#1948)\n- Release 0.11.7 (#1944)\n- Roadmap: Linux packages, cold-start USB script, video full screen, approval card size, one-option writes (#1942)\n- Pages editor: a widget that fits only the page's own upright layout goes there, left off landscape (#1939) (#1941)\n- Windows: one key turns the screens off and back on (builtin:screens) (#1905)\n- Translations: remove 64 strings the code no longer uses (#1929)\n- Widget catalog: the selected category stays readable while the pointer is on it (#1933)\n- Settings header: labelled pickers, unsaved text on narrow windows, sticky on phones (#1917)\n- Home template: Now playing with Synced lyrics, Memory and disks with Notifications, both hiding when empty (#1916)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.32/PhoneBox.ipa",
+      "size": 4589861
     }
   ],
   "news": []
