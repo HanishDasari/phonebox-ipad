@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.33",
+          "buildVersion": "33",
+          "date": "2026-12-18T05:40:21Z",
+          "localizedDescription": "- Panel: no night screen before the first settings arrive (#1962)\n- Linux: a .deb and an .rpm of the agent, made with a pinned nfpm from the tested build (#1935) (#1955)\n- Roadmap: Linux packages progress, follow-ups of #1946, #1951 and #1953 (#1954)\n- builtin:screens follow-ups: own-state keys, cover rounds, a steady test (#1953)\n- Linux: a .tar.gz of the agent next to each Linux zip, which keeps the run bit (#1936) (#1950)\n- News feeds: keep the feed when a date has non-ASCII digits, read +hh:mm offsets (#1951)\n- Linux: an agent installed by a package manager leaves its updates to it (#1934) (#1946)\n- Roadmap: lyric styles for the Synced lyrics widget (#1945) (#1952)\n- Agent tests: three WSL hook tests no longer fail where Windows cannot create a symlink (#1949)\n- Page overview: the header wraps and the tiles keep a readable height on a landscape phone (#1947)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.33/PhoneBox.ipa",
+          "size": 4592012,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.32",
           "buildVersion": "32",
           "date": "2026-12-17T22:19:49Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.24/PhoneBox.ipa",
           "size": 3907563,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.23",
-          "buildVersion": "23",
-          "date": "2026-12-12T09:48:51Z",
-          "localizedDescription": "- UI tests: stop pc-look, HA voice and spectrum failing on main (#1641)\n- Roadmap: #1631 review follow-ups (#1636)\n- Camera widget: tap to enlarge one camera (#1628) (#1631)\n- Roadmap: add #1630 disk metrics and #1633 Linux freeze (#1635)\n- Persian strings for the computer icon and colour picker (#1632)\n- Widgets: offer OpenCode in the Providers lists (#1613) (#1623)\n- Make the overview's computer switcher larger, with an icon and colour per computer (#1629)\n- Merge pull request #1607 from ersinkoc/finish-1534\n- Roadmap: batch follow-ups and #1622 (#1627)\n- Merge pull request #1614 from ersinkoc/batch-ai",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.23/PhoneBox.ipa",
-          "size": 3886505,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.32",
-      "versionDate": "2026-12-17T22:19:49Z",
-      "versionDescription": "- Scoop and winget manifests for 0.11.7\n- Tests: the screens slack test proves nothing once the runner stalls past the slack (#1948)\n- Release 0.11.7 (#1944)\n- Roadmap: Linux packages, cold-start USB script, video full screen, approval card size, one-option writes (#1942)\n- Pages editor: a widget that fits only the page's own upright layout goes there, left off landscape (#1939) (#1941)\n- Windows: one key turns the screens off and back on (builtin:screens) (#1905)\n- Translations: remove 64 strings the code no longer uses (#1929)\n- Widget catalog: the selected category stays readable while the pointer is on it (#1933)\n- Settings header: labelled pickers, unsaved text on narrow windows, sticky on phones (#1917)\n- Home template: Now playing with Synced lyrics, Memory and disks with Notifications, both hiding when empty (#1916)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.32/PhoneBox.ipa",
-      "size": 4589861
+      "version": "0.1.0.33",
+      "versionDate": "2026-12-18T05:40:21Z",
+      "versionDescription": "- Panel: no night screen before the first settings arrive (#1962)\n- Linux: a .deb and an .rpm of the agent, made with a pinned nfpm from the tested build (#1935) (#1955)\n- Roadmap: Linux packages progress, follow-ups of #1946, #1951 and #1953 (#1954)\n- builtin:screens follow-ups: own-state keys, cover rounds, a steady test (#1953)\n- Linux: a .tar.gz of the agent next to each Linux zip, which keeps the run bit (#1936) (#1950)\n- News feeds: keep the feed when a date has non-ASCII digits, read +hh:mm offsets (#1951)\n- Linux: an agent installed by a package manager leaves its updates to it (#1934) (#1946)\n- Roadmap: lyric styles for the Synced lyrics widget (#1945) (#1952)\n- Agent tests: three WSL hook tests no longer fail where Windows cannot create a symlink (#1949)\n- Page overview: the header wraps and the tiles keep a readable height on a landscape phone (#1947)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.33/PhoneBox.ipa",
+      "size": 4592012
     }
   ],
   "news": []
