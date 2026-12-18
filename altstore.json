@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.35",
+          "buildVersion": "35",
+          "date": "2026-12-18T22:14:39Z",
+          "localizedDescription": "- USB reconnect: a pending role swap outlives the script; only its own wake lock (#2042)\n- Community add-ons: PhoneBox Remote Workstation (Desktop View) (#2041)\n- Changelog and roadmap: the rest of the 2026-12-18 merges (#2040)\n- Phone connection: a phone left plugged in finds the computer again after a cold start (#1925) (#2034)\n- Computer temperatures follow the °C/°F setting; Stocks in the guide (#2035) (#2038)\n- Games widget: pictures no longer flicker, and the last session's cover keeps its size (#2036)\n- Mail: Gmail on macOS, a CRL-only certificate's unknown revocation is accepted (#2032) (#2033)\n- TrueNAS widget: overview and pools (part 1 of #1869) (#2031)\n- Metric tile, Gauge and Chart: maximum, average and per-core CPU clocks (#1922) (#2030)\n- Sessions widget: the edition filter and the Global badge (#1979 step 3) (#2027)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.35/PhoneBox.ipa",
+          "size": 4739955,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.34",
           "buildVersion": "34",
           "date": "2026-12-18T13:04:30Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.26/PhoneBox.ipa",
           "size": 4341066,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.25",
-          "buildVersion": "25",
-          "date": "2026-12-13T21:59:01Z",
-          "localizedDescription": "- Plugins, stage 2: the Settings screen to install, review and remove plugins (#40) (#1669)\n- Android: stop GPU-driver crash loops with a safe graphics mode (#1674)\n- Choosing the phone: names, one entry per phone, versions, missing-phone warning (#951) (#1675)\n- Pairing without a camera: paste a pairing link (#988) (#1667)\n- Scoop and winget manifests for 0.11.2\n- Release 0.11.2: versions, changelog and roadmap follow-ups (#1665)\n- Browser panel: open the panel in any browser over Wi-Fi/Tailscale, add to home screen (#41) (#1656)\n- Tests: stop a timing flake in the Windows session retry test (#1664)\n- CI: cache the Robolectric runtime and retry the Android unit-test step once (#1663)\n- Listen to PC audio: keep playing on other pages (opt-in) (#1661)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.25/PhoneBox.ipa",
-          "size": 4305815,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.34",
-      "versionDate": "2026-12-18T13:04:30Z",
-      "versionDescription": "- Roadmap: merges of 2026-12-18 midday, WorkBuddy plan, VGN batteries, flaky tests fixed (#1987)\n- Linux packages: the launcher opens Settings when it starts the agent (#1982)\n- Add GitHub Copilot as an opt-in quota provider (#1926)\n- News feeds: no date when a non-ASCII digit is in the seconds or the offset (#1985)\n- Tests: three flaky agent tests (Discord pass, WorkBuddy stamp, chatty MQTT topic) (#1983)\n- Synced lyrics: a Lyric style option with four looks (Thread, Sing, Neon, Scroll) and script-aware words (#1971)\n- macOS: the audio device widgets list and control Core Audio devices (#1956) (#1959)\n- Android: recover when WebView stalls loading packaged scripts (#1920)\n- AI quotas and CodexBar: draw the cards again only when they change (#1976) (#1978)\n- Roadmap: follow-ups of the 2026-12-18 merges, new contributions and requests (#1977)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.34/PhoneBox.ipa",
-      "size": 4628697
+      "version": "0.1.0.35",
+      "versionDate": "2026-12-18T22:14:39Z",
+      "versionDescription": "- USB reconnect: a pending role swap outlives the script; only its own wake lock (#2042)\n- Community add-ons: PhoneBox Remote Workstation (Desktop View) (#2041)\n- Changelog and roadmap: the rest of the 2026-12-18 merges (#2040)\n- Phone connection: a phone left plugged in finds the computer again after a cold start (#1925) (#2034)\n- Computer temperatures follow the °C/°F setting; Stocks in the guide (#2035) (#2038)\n- Games widget: pictures no longer flicker, and the last session's cover keeps its size (#2036)\n- Mail: Gmail on macOS, a CRL-only certificate's unknown revocation is accepted (#2032) (#2033)\n- TrueNAS widget: overview and pools (part 1 of #1869) (#2031)\n- Metric tile, Gauge and Chart: maximum, average and per-core CPU clocks (#1922) (#2030)\n- Sessions widget: the edition filter and the Global badge (#1979 step 3) (#2027)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.35/PhoneBox.ipa",
+      "size": 4739955
     }
   ],
   "news": []
