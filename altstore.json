@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.36",
+          "buildVersion": "36",
+          "date": "2026-12-19T05:31:42Z",
+          "localizedDescription": "- Numpad widget: the 17 keys of a PC keypad (#909) (#2061)\n- Translations: correct a text in Settings › System › Translations, text only, saved with the settings (#2060)\n- UI tests: keep the test server's connections open (ERR_ADDRESS_IN_USE on Windows) (#2059)\n- Changelog and roadmap: the 2026-12-19 merges (#2058)\n- Panel: a one-minute fireworks show when the new year starts (#2056)\n- Bluetooth headset microphone as the phone mic (finishes #1755) (#2057)\n- AI quotas: add Kilo as a selectable CodexBar provider (#1964) (#2055)\n- All apps: a tap no longer blanks every icon (#2052) (#2054)\n- Translations: Settings › System lists the texts a language has not translated, leaves as in English or translates in several ways (#2050)\n- Tests: test ports from a fixed range, not the OS's ephemeral pick (#1653) (#2048)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.36/PhoneBox.ipa",
+          "size": 4804275,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.35",
           "buildVersion": "35",
           "date": "2026-12-18T22:14:39Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.27/PhoneBox.ipa",
           "size": 4390261,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.26",
-          "buildVersion": "26",
-          "date": "2026-12-14T14:35:22Z",
-          "localizedDescription": "- Antigravity quota: read agy 1.5.22+ through its usage subcommand (#1683) (#1688)\n- ROADMAP: December 14 triage (in-progress contributions, accepted features, waiting on reports, review follow-ups) (#1698)\n- Keep highlighted synced lyrics inside the list in LTR and RTL (#1670)\n- WorkBuddy: report a quiet session's heartbeat as an age, not a verdict (#1695)\n- Add a Second brain template page (#1672)\n- Linux: start adb server in its own systemd scope (#1676)\n- Rules: a sentence under each rule, calendar-event and phone-battery conditions (#943, #982) (#1680)\n- Settings: a better widget list (word search, categories, recently used, drop on the canvas) (#1681)\n- Settings redesign: analysis and a staged plan (#1679)\n- Scoop and winget manifests for 0.11.3",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.26/PhoneBox.ipa",
-          "size": 4341066,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.35",
-      "versionDate": "2026-12-18T22:14:39Z",
-      "versionDescription": "- USB reconnect: a pending role swap outlives the script; only its own wake lock (#2042)\n- Community add-ons: PhoneBox Remote Workstation (Desktop View) (#2041)\n- Changelog and roadmap: the rest of the 2026-12-18 merges (#2040)\n- Phone connection: a phone left plugged in finds the computer again after a cold start (#1925) (#2034)\n- Computer temperatures follow the °C/°F setting; Stocks in the guide (#2035) (#2038)\n- Games widget: pictures no longer flicker, and the last session's cover keeps its size (#2036)\n- Mail: Gmail on macOS, a CRL-only certificate's unknown revocation is accepted (#2032) (#2033)\n- TrueNAS widget: overview and pools (part 1 of #1869) (#2031)\n- Metric tile, Gauge and Chart: maximum, average and per-core CPU clocks (#1922) (#2030)\n- Sessions widget: the edition filter and the Global badge (#1979 step 3) (#2027)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.35/PhoneBox.ipa",
-      "size": 4739955
+      "version": "0.1.0.36",
+      "versionDate": "2026-12-19T05:31:42Z",
+      "versionDescription": "- Numpad widget: the 17 keys of a PC keypad (#909) (#2061)\n- Translations: correct a text in Settings › System › Translations, text only, saved with the settings (#2060)\n- UI tests: keep the test server's connections open (ERR_ADDRESS_IN_USE on Windows) (#2059)\n- Changelog and roadmap: the 2026-12-19 merges (#2058)\n- Panel: a one-minute fireworks show when the new year starts (#2056)\n- Bluetooth headset microphone as the phone mic (finishes #1755) (#2057)\n- AI quotas: add Kilo as a selectable CodexBar provider (#1964) (#2055)\n- All apps: a tap no longer blanks every icon (#2052) (#2054)\n- Translations: Settings › System lists the texts a language has not translated, leaves as in English or translates in several ways (#2050)\n- Tests: test ports from a fixed range, not the OS's ephemeral pick (#1653) (#2048)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.36/PhoneBox.ipa",
+      "size": 4804275
     }
   ],
   "news": []
