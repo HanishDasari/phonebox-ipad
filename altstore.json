@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.37",
+          "buildVersion": "37",
+          "date": "2026-12-19T12:35:11Z",
+          "localizedDescription": "- Release 0.11.8 (#2069)\n- WorkBuddy: judge a chat's end from its transcript when the status file is silent (finishes #2066) (#2068)\n- Hardening: phone trust, local port and update checks (#2067)\n- Docs: official downloads only; warn about a copy-cat site (#2065)\n- WorkBuddy: resolve elicitation and approval ids without an edition prefix (also fixes the edition filter and badges the CN chat) (#2063)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.37/PhoneBox.ipa",
+          "size": 4812238,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.36",
           "buildVersion": "36",
           "date": "2026-12-19T05:31:42Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.28/PhoneBox.ipa",
           "size": 4445103,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.27",
-          "buildVersion": "27",
-          "date": "2026-12-15T14:19:20Z",
-          "localizedDescription": "- Linux: no unhandled exception when the agent stops (#1745)\n- Do not start Listen playback in the settings preview (#1742)\n- Keep successful web demo requests out of the UI test logs (#1748)\n- Shard browser tests and verify full coverage behind the required UI check (#1750)\n- Add a Blinking colon option to the Clock widget (#1706)\n- Device batteries: AULA and AJAZZ wireless keyboards on their 2.4 GHz dongle (#1708)\n- Scoop and winget manifests for 0.11.4\n- Release 0.11.4: versions, changelog and roadmap follow-ups (#1732)\n- Settings: the layout editor puts the canvas first (stage 3 of the Settings redesign) (#1725)\n- Discord: a stop while Discord is silent is a cancellation, not a failed background service (#1719) (#1723)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.27/PhoneBox.ipa",
-          "size": 4390261,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.36",
-      "versionDate": "2026-12-19T05:31:42Z",
-      "versionDescription": "- Numpad widget: the 17 keys of a PC keypad (#909) (#2061)\n- Translations: correct a text in Settings › System › Translations, text only, saved with the settings (#2060)\n- UI tests: keep the test server's connections open (ERR_ADDRESS_IN_USE on Windows) (#2059)\n- Changelog and roadmap: the 2026-12-19 merges (#2058)\n- Panel: a one-minute fireworks show when the new year starts (#2056)\n- Bluetooth headset microphone as the phone mic (finishes #1755) (#2057)\n- AI quotas: add Kilo as a selectable CodexBar provider (#1964) (#2055)\n- All apps: a tap no longer blanks every icon (#2052) (#2054)\n- Translations: Settings › System lists the texts a language has not translated, leaves as in English or translates in several ways (#2050)\n- Tests: test ports from a fixed range, not the OS's ephemeral pick (#1653) (#2048)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.36/PhoneBox.ipa",
-      "size": 4804275
+      "version": "0.1.0.37",
+      "versionDate": "2026-12-19T12:35:11Z",
+      "versionDescription": "- Release 0.11.8 (#2069)\n- WorkBuddy: judge a chat's end from its transcript when the status file is silent (finishes #2066) (#2068)\n- Hardening: phone trust, local port and update checks (#2067)\n- Docs: official downloads only; warn about a copy-cat site (#2065)\n- WorkBuddy: resolve elicitation and approval ids without an edition prefix (also fixes the edition filter and badges the CN chat) (#2063)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.37/PhoneBox.ipa",
+      "size": 4812238
     }
   ],
   "news": []
