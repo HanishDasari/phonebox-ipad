@@ -1,6 +1,6 @@
 {
-  "upstreamCommit": "07e8011de4fb2410e2112906506153aa86dc366f",
+  "upstreamCommit": "be8564e6868329a379f3c666fcff6013eaadf8d1",
   "patches": "a8ae6a1a84c294f2",
-  "version": "0.1.0.37",
-  "date": "2026-12-19T12:35:11Z"
+  "version": "0.1.0.38",
+  "date": "2026-12-19T21:31:48Z"
 }

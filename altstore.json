@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.38",
+          "buildVersion": "38",
+          "date": "2026-12-19T21:31:48Z",
+          "localizedDescription": "- Translations: refuse an unknown option in tools/merge-translations.js, and count only what Export saves (#2086)\n- Changelog and roadmap: the merges of 2026-12-19 after 0.11.8 (#2085)\n- Two flaky UI tests: battery care setup time, and a resize before fullscreenchange (#2084)\n- Shared quota reader: the last card comes back when shown again, a refusal per key (#2078)\n- Translations: context notes, an export of the corrections, and tools/merge-translations.js to turn it into a pull request (#2083)\n- Battery care: say when Android already limits charging (#2081)\n- Scoop and winget manifests for 0.11.8\n- Settings: a select option saved as a number no longer breaks the Pages editor (#2074)\n- Support fullscreen video in Android web page widgets (#2077)\n- Mac calendars: a removed calendar is missing, no option-like ids, the 20 limit (#2075)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.38/PhoneBox.ipa",
+          "size": 4823435,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.37",
           "buildVersion": "37",
           "date": "2026-12-19T12:35:11Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.29/PhoneBox.ipa",
           "size": 4465213,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.28",
-          "buildVersion": "28",
-          "date": "2026-12-16T08:44:50Z",
-          "localizedDescription": "- Roadmap: only the changed push key into a Custom HTML frame (#1793) and two more flaky tests (#1798)\n- Scoop and winget manifests for 0.11.6\n- Release 0.11.6 (#1796)\n- Changelog and roadmap for Audio devices, output icons, Win-CodexBar CLI, Codex MCP setup and Now playing without polling (#1795)\n- LlamaSwap monitor test: a pending stream stopped by the refresh may end quietly or by cancellation (#1792)\n- Quotas: support Win-CodexBar CLI output and discovery (#1721)\n- Add optional per-device icons to Output selection (#1784)\n- Manage Codex MCP registration from PhoneBox Settings on Windows (#1789)\n- Linux: read Now playing when playerctl --follow reports a change, not every second (#1787)\n- Audio devices card: output and microphone selection in one widget (#1734)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.28/PhoneBox.ipa",
-          "size": 4445103,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.37",
-      "versionDate": "2026-12-19T12:35:11Z",
-      "versionDescription": "- Release 0.11.8 (#2069)\n- WorkBuddy: judge a chat's end from its transcript when the status file is silent (finishes #2066) (#2068)\n- Hardening: phone trust, local port and update checks (#2067)\n- Docs: official downloads only; warn about a copy-cat site (#2065)\n- WorkBuddy: resolve elicitation and approval ids without an edition prefix (also fixes the edition filter and badges the CN chat) (#2063)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.37/PhoneBox.ipa",
-      "size": 4812238
+      "version": "0.1.0.38",
+      "versionDate": "2026-12-19T21:31:48Z",
+      "versionDescription": "- Translations: refuse an unknown option in tools/merge-translations.js, and count only what Export saves (#2086)\n- Changelog and roadmap: the merges of 2026-12-19 after 0.11.8 (#2085)\n- Two flaky UI tests: battery care setup time, and a resize before fullscreenchange (#2084)\n- Shared quota reader: the last card comes back when shown again, a refusal per key (#2078)\n- Translations: context notes, an export of the corrections, and tools/merge-translations.js to turn it into a pull request (#2083)\n- Battery care: say when Android already limits charging (#2081)\n- Scoop and winget manifests for 0.11.8\n- Settings: a select option saved as a number no longer breaks the Pages editor (#2074)\n- Support fullscreen video in Android web page widgets (#2077)\n- Mac calendars: a removed calendar is missing, no option-like ids, the 20 limit (#2075)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.38/PhoneBox.ipa",
+      "size": 4823435
     }
   ],
   "news": []
