@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.40",
+          "buildVersion": "40",
+          "date": "2026-12-20T12:40:48Z",
+          "localizedDescription": "- Panel: remember a closed outdated-WebView notice on the device (#2107) (#2118)\n- Synced lyrics: more time for a slow LRCLIB answer and a shorter pause when it can't be reached (#2111) (#2117)\n- Fix Mali-G76 crash on Shortcuts page and main-process exit logging (#2093)\n- Games widget: fix narrow idle tabs, fractional VRAM and malformed play-time stats (#2106)\n- Settings: an empty Slack, Gitea or Trello token from Apply JSON is a removal (#2109)\n- AI quotas: the Overview card in the List layout keeps its details and footer (#1716) (#2110)\n- System widgets: list disks mounted at /mnt/cache, /mnt/c2 and the like, only /mnt/c is WSL's drive (#2116)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.40/PhoneBox.ipa",
+          "size": 4831863,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.39",
           "buildVersion": "39",
           "date": "2026-12-20T05:21:55Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.31/PhoneBox.ipa",
           "size": 4614241,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.30",
-          "buildVersion": "30",
-          "date": "2026-12-17T06:12:49Z",
-          "localizedDescription": "- Roadmap: swipe distance to turn the page (#1875) (#1876)\n- Album art tint: clear the colours at once below Vivid while a cover loads, and label the Display select (#1853 follow-up) (#1872)\n- Roadmap: per-key refusal records and empty keys from Apply JSON (#1874)\n- Add the Kimi for Coding quota (#1871)\n- UI tests: fix the clock in the album tint page-level test (it failed at night) (#1873)\n- Codex: extra Codex profiles, one codex@<label> quota card each, sessions marked (#633) (#1744)\n- Roadmap: shared reader parked reading, the settings backup and the translations page (#1870)\n- Add the OpenCode Go plan usage (#1867)\n- Album art tint: Vivid and Immersive levels with the cover's colours, and a level per page (#1802) (#1853)\n- Browser panel: read the pushed values, so Push value and Custom HTML widgets show them (#1868)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.30/PhoneBox.ipa",
-          "size": 4604452,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.39",
-      "versionDate": "2026-12-20T05:21:55Z",
-      "versionDescription": "- Changelog and roadmap: the 2026-12-19 evening merges and new requests (#2098)\n- Show OpenCode conversations in AI sessions with opt-in sharing (#2064)\n- Settings: an empty quota key from Apply JSON is a removal (#2092)\n- Finished message: an optional full-screen card (#2076) (#2082)\n- Lyrics: every search within five seconds before a twenty-second match (#1797 follow-up) (#2096)\n- Docs: a removed key stays in config.json.bak until the next save (#2095)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.39/PhoneBox.ipa",
-      "size": 4830826
+      "version": "0.1.0.40",
+      "versionDate": "2026-12-20T12:40:48Z",
+      "versionDescription": "- Panel: remember a closed outdated-WebView notice on the device (#2107) (#2118)\n- Synced lyrics: more time for a slow LRCLIB answer and a shorter pause when it can't be reached (#2111) (#2117)\n- Fix Mali-G76 crash on Shortcuts page and main-process exit logging (#2093)\n- Games widget: fix narrow idle tabs, fractional VRAM and malformed play-time stats (#2106)\n- Settings: an empty Slack, Gitea or Trello token from Apply JSON is a removal (#2109)\n- AI quotas: the Overview card in the List layout keeps its details and footer (#1716) (#2110)\n- System widgets: list disks mounted at /mnt/cache, /mnt/c2 and the like, only /mnt/c is WSL's drive (#2116)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.40/PhoneBox.ipa",
+      "size": 4831863
     }
   ],
   "news": []
