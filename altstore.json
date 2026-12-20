@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.39",
+          "buildVersion": "39",
+          "date": "2026-12-20T05:21:55Z",
+          "localizedDescription": "- Changelog and roadmap: the 2026-12-19 evening merges and new requests (#2098)\n- Show OpenCode conversations in AI sessions with opt-in sharing (#2064)\n- Settings: an empty quota key from Apply JSON is a removal (#2092)\n- Finished message: an optional full-screen card (#2076) (#2082)\n- Lyrics: every search within five seconds before a twenty-second match (#1797 follow-up) (#2096)\n- Docs: a removed key stays in config.json.bak until the next save (#2095)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.39/PhoneBox.ipa",
+          "size": 4830826,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.38",
           "buildVersion": "38",
           "date": "2026-12-19T21:31:48Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.30/PhoneBox.ipa",
           "size": 4604452,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.29",
-          "buildVersion": "29",
-          "date": "2026-12-16T21:27:23Z",
-          "localizedDescription": "- Quota reader: the address is read per pass and counts in the refusal window; docs follow the built spec (#1842)\n- Quota: one shared reader for the key-read providers (step 2 of the quota architecture) (#1837)\n- Docs: follow-ups of merged pull requests, quota series progress (#1836)\n- Roadmap: widgets that give their space back, resize cards on the phone (#1830, #1831) (#1833)\n- Changelog: Listen silence on Linux, extra quota accounts, quota List layout (#1727, #1711, #1716) (#1832)\n- Add a List layout to the AI quotas and CodexBar widgets (#1716)\n- Add the other accounts of the plans that are read with an API key (#1711)\n- Listen to PC audio (Linux): silence computer speakers while listening (#1727)\n- Roadmap: Linux lock follow, Now playing app filter, cold-start phone recovery (#1828)\n- Antigravity quota on Linux: accept an unlocked sign-in in the default Secret Service collection (#1823) (#1827)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.29/PhoneBox.ipa",
-          "size": 4465213,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.38",
-      "versionDate": "2026-12-19T21:31:48Z",
-      "versionDescription": "- Translations: refuse an unknown option in tools/merge-translations.js, and count only what Export saves (#2086)\n- Changelog and roadmap: the merges of 2026-12-19 after 0.11.8 (#2085)\n- Two flaky UI tests: battery care setup time, and a resize before fullscreenchange (#2084)\n- Shared quota reader: the last card comes back when shown again, a refusal per key (#2078)\n- Translations: context notes, an export of the corrections, and tools/merge-translations.js to turn it into a pull request (#2083)\n- Battery care: say when Android already limits charging (#2081)\n- Scoop and winget manifests for 0.11.8\n- Settings: a select option saved as a number no longer breaks the Pages editor (#2074)\n- Support fullscreen video in Android web page widgets (#2077)\n- Mac calendars: a removed calendar is missing, no option-like ids, the 20 limit (#2075)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.38/PhoneBox.ipa",
-      "size": 4823435
+      "version": "0.1.0.39",
+      "versionDate": "2026-12-20T05:21:55Z",
+      "versionDescription": "- Changelog and roadmap: the 2026-12-19 evening merges and new requests (#2098)\n- Show OpenCode conversations in AI sessions with opt-in sharing (#2064)\n- Settings: an empty quota key from Apply JSON is a removal (#2092)\n- Finished message: an optional full-screen card (#2076) (#2082)\n- Lyrics: every search within five seconds before a twenty-second match (#1797 follow-up) (#2096)\n- Docs: a removed key stays in config.json.bak until the next save (#2095)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.39/PhoneBox.ipa",
+      "size": 4830826
     }
   ],
   "news": []
