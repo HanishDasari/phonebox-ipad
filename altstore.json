@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.43",
+          "buildVersion": "43",
+          "date": "2026-12-21T15:51:16Z",
+          "localizedDescription": "- Changelog and roadmap: the 2026-12-21 afternoon merges and requests (#2176)\n- WorkBuddy: one compatibility layer reads workspace-display-names.json, by its schema version (#2156)\n- Bump @playwright/test from 1.66.0 to 1.66.1 in /tools/ui-tests (#2171)\n- Bump the tests group with 3 updates (#2172)\n- macOS audio devices: a device Core Audio cannot read marks the listing incomplete, so \"Unmute microphones\" keeps its record (#1959 follow-up) (#2173)\n- Apps (this device): badges get a screen-reader label; changelog and roadmap after 0.12.0 (#2170)\n- Plugins: a staged folder move that fails with an IO error is tried twice more (#2154)\n- Local-file cover: one lookup per song for both readers, legacy ~/Dropbox and linked cloud folders skipped, PRIVACY.md wording (#1756 follow-ups) (#2166)\n- Claude Code: keep prompts waiting while the phone is away (#2167)\n- Scoop and winget manifests for 0.12.0",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.43/PhoneBox.ipa",
+          "size": 4873976,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.42",
           "buildVersion": "42",
           "date": "2026-12-21T05:57:24Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.34/PhoneBox.ipa",
           "size": 4628697,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.33",
-          "buildVersion": "33",
-          "date": "2026-12-18T05:40:21Z",
-          "localizedDescription": "- Panel: no night screen before the first settings arrive (#1962)\n- Linux: a .deb and an .rpm of the agent, made with a pinned nfpm from the tested build (#1935) (#1955)\n- Roadmap: Linux packages progress, follow-ups of #1946, #1951 and #1953 (#1954)\n- builtin:screens follow-ups: own-state keys, cover rounds, a steady test (#1953)\n- Linux: a .tar.gz of the agent next to each Linux zip, which keeps the run bit (#1936) (#1950)\n- News feeds: keep the feed when a date has non-ASCII digits, read +hh:mm offsets (#1951)\n- Linux: an agent installed by a package manager leaves its updates to it (#1934) (#1946)\n- Roadmap: lyric styles for the Synced lyrics widget (#1945) (#1952)\n- Agent tests: three WSL hook tests no longer fail where Windows cannot create a symlink (#1949)\n- Page overview: the header wraps and the tiles keep a readable height on a landscape phone (#1947)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.33/PhoneBox.ipa",
-          "size": 4592012,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.42",
-      "versionDate": "2026-12-21T05:57:24Z",
-      "versionDescription": "- Merge fix/quota-card-flash-tests into main\n- Record local agent, Android, Python and UI coverage reports\n- Reduce repeated state reads and panel startup work, and add cross-project coverage checks\n- Tap sound: a chime no longer shortens the 20 s awake window a tap opened (#2011 follow-up) (#2149)\n- Changelog and roadmap: the 2026-12-20 night merges and requests (#2148)\n- Tests: exercise the quota list redraw and unchanged 30 s tick (#1976)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.42/PhoneBox.ipa",
-      "size": 4863839
+      "version": "0.1.0.43",
+      "versionDate": "2026-12-21T15:51:16Z",
+      "versionDescription": "- Changelog and roadmap: the 2026-12-21 afternoon merges and requests (#2176)\n- WorkBuddy: one compatibility layer reads workspace-display-names.json, by its schema version (#2156)\n- Bump @playwright/test from 1.66.0 to 1.66.1 in /tools/ui-tests (#2171)\n- Bump the tests group with 3 updates (#2172)\n- macOS audio devices: a device Core Audio cannot read marks the listing incomplete, so \"Unmute microphones\" keeps its record (#1959 follow-up) (#2173)\n- Apps (this device): badges get a screen-reader label; changelog and roadmap after 0.12.0 (#2170)\n- Plugins: a staged folder move that fails with an IO error is tried twice more (#2154)\n- Local-file cover: one lookup per song for both readers, legacy ~/Dropbox and linked cloud folders skipped, PRIVACY.md wording (#1756 follow-ups) (#2166)\n- Claude Code: keep prompts waiting while the phone is away (#2167)\n- Scoop and winget manifests for 0.12.0",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.43/PhoneBox.ipa",
+      "size": 4873976
     }
   ],
   "news": []
