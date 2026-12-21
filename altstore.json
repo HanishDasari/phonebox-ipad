@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.42",
+          "buildVersion": "42",
+          "date": "2026-12-21T05:57:24Z",
+          "localizedDescription": "- Merge fix/quota-card-flash-tests into main\n- Record local agent, Android, Python and UI coverage reports\n- Reduce repeated state reads and panel startup work, and add cross-project coverage checks\n- Tap sound: a chime no longer shortens the 20 s awake window a tap opened (#2011 follow-up) (#2149)\n- Changelog and roadmap: the 2026-12-20 night merges and requests (#2148)\n- Tests: exercise the quota list redraw and unchanged 30 s tick (#1976)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.42/PhoneBox.ipa",
+          "size": 4863839,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.41",
           "buildVersion": "41",
           "date": "2026-12-20T21:48:52Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.33/PhoneBox.ipa",
           "size": 4592012,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.32",
-          "buildVersion": "32",
-          "date": "2026-12-17T22:19:49Z",
-          "localizedDescription": "- Scoop and winget manifests for 0.11.7\n- Tests: the screens slack test proves nothing once the runner stalls past the slack (#1948)\n- Release 0.11.7 (#1944)\n- Roadmap: Linux packages, cold-start USB script, video full screen, approval card size, one-option writes (#1942)\n- Pages editor: a widget that fits only the page's own upright layout goes there, left off landscape (#1939) (#1941)\n- Windows: one key turns the screens off and back on (builtin:screens) (#1905)\n- Translations: remove 64 strings the code no longer uses (#1929)\n- Widget catalog: the selected category stays readable while the pointer is on it (#1933)\n- Settings header: labelled pickers, unsaved text on narrow windows, sticky on phones (#1917)\n- Home template: Now playing with Synced lyrics, Memory and disks with Notifications, both hiding when empty (#1916)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.32/PhoneBox.ipa",
-          "size": 4589861,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.41",
-      "versionDate": "2026-12-20T21:48:52Z",
-      "versionDescription": "- Community add-ons: add PhoneBox Desk Pack (#2145)\n- Custom HTML spectrum: the agent tells a web address with the panel's whitespace (#1992 follow-up) (#2147)\n- News feeds: no date when a digit outside the BMP is in the seconds or the offset (#1985 follow-up) (#2146)\n- Live stream: a stuck read is reported only while it is still reading; the wait test waits for the wait (#2139) (#2144)\n- Live stream: a state read that never returns no longer stops every stream (#2139) (#2142)\n- Extra Claude Code folders: a \"No quota card\" option (#2128) (#2140)\n- Translations: a review of the whole French interface (1,171 texts) (#2135)\n- Changelog and roadmap: the 2026-12-20 evening merges and new requests (#2137)\n- Translations: tools/merge-translations.js finds a text shipped as its English (#2136)\n- NAS widget: Unraid servers, read-only (part 2 of #2089) (#2134)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.41/PhoneBox.ipa",
-      "size": 4862049
+      "version": "0.1.0.42",
+      "versionDate": "2026-12-21T05:57:24Z",
+      "versionDescription": "- Merge fix/quota-card-flash-tests into main\n- Record local agent, Android, Python and UI coverage reports\n- Reduce repeated state reads and panel startup work, and add cross-project coverage checks\n- Tap sound: a chime no longer shortens the 20 s awake window a tap opened (#2011 follow-up) (#2149)\n- Changelog and roadmap: the 2026-12-20 night merges and requests (#2148)\n- Tests: exercise the quota list redraw and unchanged 30 s tick (#1976)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.42/PhoneBox.ipa",
+      "size": 4863839
     }
   ],
   "news": []
