@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.46",
+          "buildVersion": "46",
+          "date": "2026-12-22T23:27:08Z",
+          "localizedDescription": "- Release 0.13.0 (#2265)\n- AI quotas: a widget can hide single accounts of a provider with hiddenAccounts (#2141) (#2143)\n- HaStream tests: the late snapshot waits for the test, not for a time (#2266)\n- Docs: running the agent on a Synology NAS (#2264)\n- Audio outputs can be left out of the Control Deck widgets (#2091)\n- Settings: read CSV feeds with spaced quotes and empty categories (#2263)\n- Linux: follow the computer lock and monitor power-off for the USB panel (#1824) (#2257)\n- Open an app's call screen when it rings over the panel (#2112) (#2222)\n- Tray: correct the French labels (#2262)\n- Add StepFun Step Plan quota provider (#2242)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.46/PhoneBox.ipa",
+          "size": 4957639,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.45",
           "buildVersion": "45",
           "date": "2026-12-22T14:34:39Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.37/PhoneBox.ipa",
           "size": 4812238,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.36",
-          "buildVersion": "36",
-          "date": "2026-12-19T05:31:42Z",
-          "localizedDescription": "- Numpad widget: the 17 keys of a PC keypad (#909) (#2061)\n- Translations: correct a text in Settings › System › Translations, text only, saved with the settings (#2060)\n- UI tests: keep the test server's connections open (ERR_ADDRESS_IN_USE on Windows) (#2059)\n- Changelog and roadmap: the 2026-12-19 merges (#2058)\n- Panel: a one-minute fireworks show when the new year starts (#2056)\n- Bluetooth headset microphone as the phone mic (finishes #1755) (#2057)\n- AI quotas: add Kilo as a selectable CodexBar provider (#1964) (#2055)\n- All apps: a tap no longer blanks every icon (#2052) (#2054)\n- Translations: Settings › System lists the texts a language has not translated, leaves as in English or translates in several ways (#2050)\n- Tests: test ports from a fixed range, not the OS's ephemeral pick (#1653) (#2048)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.36/PhoneBox.ipa",
-          "size": 4804275,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.45",
-      "versionDate": "2026-12-22T14:34:39Z",
-      "versionDescription": "- HaStream tests: assert the counted failures, not the connects (#2240)\n- Synced lyrics: a small seek always moves the word's fill (#2239)\n- Antigravity: permission prompts on the phone, off by default (#1244, #215) (#2079)\n- Synced lyrics: reset the fetcher when going idle so the same track retries (#2197)\n- Disk used: send a unique volume id so mounts sharing a label stay separate (#2193)\n- Roadmap: StepFun quota (#2237) (#2238)\n- Changelog and roadmap: #2213, #2215, #2230, #2232 and #2235 (#2236)\n- WorkBuddy: a chat's context size in its session details (#2215)\n- Home Assistant: read only the widgets' entities over the WebSocket API (#2186) (#2232)\n- OBS mixer: list only inputs with audio (#2233) (#2235)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.45/PhoneBox.ipa",
-      "size": 4927688
+      "version": "0.1.0.46",
+      "versionDate": "2026-12-22T23:27:08Z",
+      "versionDescription": "- Release 0.13.0 (#2265)\n- AI quotas: a widget can hide single accounts of a provider with hiddenAccounts (#2141) (#2143)\n- HaStream tests: the late snapshot waits for the test, not for a time (#2266)\n- Docs: running the agent on a Synology NAS (#2264)\n- Audio outputs can be left out of the Control Deck widgets (#2091)\n- Settings: read CSV feeds with spaced quotes and empty categories (#2263)\n- Linux: follow the computer lock and monitor power-off for the USB panel (#1824) (#2257)\n- Open an app's call screen when it rings over the panel (#2112) (#2222)\n- Tray: correct the French labels (#2262)\n- Add StepFun Step Plan quota provider (#2242)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.46/PhoneBox.ipa",
+      "size": 4957639
     }
   ],
   "news": []
