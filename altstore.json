@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.45",
+          "buildVersion": "45",
+          "date": "2026-12-22T14:34:39Z",
+          "localizedDescription": "- HaStream tests: assert the counted failures, not the connects (#2240)\n- Synced lyrics: a small seek always moves the word's fill (#2239)\n- Antigravity: permission prompts on the phone, off by default (#1244, #215) (#2079)\n- Synced lyrics: reset the fetcher when going idle so the same track retries (#2197)\n- Disk used: send a unique volume id so mounts sharing a label stay separate (#2193)\n- Roadmap: StepFun quota (#2237) (#2238)\n- Changelog and roadmap: #2213, #2215, #2230, #2232 and #2235 (#2236)\n- WorkBuddy: a chat's context size in its session details (#2215)\n- Home Assistant: read only the widgets' entities over the WebSocket API (#2186) (#2232)\n- OBS mixer: list only inputs with audio (#2233) (#2235)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.45/PhoneBox.ipa",
+          "size": 4927688,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.44",
           "buildVersion": "44",
           "date": "2026-12-22T00:53:10Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.36/PhoneBox.ipa",
           "size": 4804275,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.35",
-          "buildVersion": "35",
-          "date": "2026-12-18T22:14:39Z",
-          "localizedDescription": "- USB reconnect: a pending role swap outlives the script; only its own wake lock (#2042)\n- Community add-ons: PhoneBox Remote Workstation (Desktop View) (#2041)\n- Changelog and roadmap: the rest of the 2026-12-18 merges (#2040)\n- Phone connection: a phone left plugged in finds the computer again after a cold start (#1925) (#2034)\n- Computer temperatures follow the °C/°F setting; Stocks in the guide (#2035) (#2038)\n- Games widget: pictures no longer flicker, and the last session's cover keeps its size (#2036)\n- Mail: Gmail on macOS, a CRL-only certificate's unknown revocation is accepted (#2032) (#2033)\n- TrueNAS widget: overview and pools (part 1 of #1869) (#2031)\n- Metric tile, Gauge and Chart: maximum, average and per-core CPU clocks (#1922) (#2030)\n- Sessions widget: the edition filter and the Global badge (#1979 step 3) (#2027)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.35/PhoneBox.ipa",
-          "size": 4739955,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.44",
-      "versionDate": "2026-12-22T00:53:10Z",
-      "versionDescription": "- Tests: the Linux capture test waits until the capture is reading (#2220)\n- Changelog, roadmap and a Discussions link: #2208, #2210 to #2213, #2217 (#2219)\n- Tests: macOS media stream tests wait longer on a busy machine (#2218)\n- Display: message banner size, text size and colours (#2217)\n- Pet: a screen face look, a tap that fills the screen, and a full-disk reaction (#2207) (#2208)\n- Settings: the night screen's options are all in Night mode (#2212) (#2216)\n- iOS: no screen video in the panel, long pastes, battery docs (#2211)\n- Changelog and roadmap: #2204, #2206 and the Pet screen face (#2207) (#2209)\n- News feeds: an item's own title wins over an earlier media:title (#2206)\n- Android panel: show the app's version in the All pages overview (#2199) (#2204)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.44/PhoneBox.ipa",
-      "size": 4906905
+      "version": "0.1.0.45",
+      "versionDate": "2026-12-22T14:34:39Z",
+      "versionDescription": "- HaStream tests: assert the counted failures, not the connects (#2240)\n- Synced lyrics: a small seek always moves the word's fill (#2239)\n- Antigravity: permission prompts on the phone, off by default (#1244, #215) (#2079)\n- Synced lyrics: reset the fetcher when going idle so the same track retries (#2197)\n- Disk used: send a unique volume id so mounts sharing a label stay separate (#2193)\n- Roadmap: StepFun quota (#2237) (#2238)\n- Changelog and roadmap: #2213, #2215, #2230, #2232 and #2235 (#2236)\n- WorkBuddy: a chat's context size in its session details (#2215)\n- Home Assistant: read only the widgets' entities over the WebSocket API (#2186) (#2232)\n- OBS mixer: list only inputs with audio (#2233) (#2235)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.45/PhoneBox.ipa",
+      "size": 4927688
     }
   ],
   "news": []
