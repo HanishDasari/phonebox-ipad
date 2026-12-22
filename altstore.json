@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.44",
+          "buildVersion": "44",
+          "date": "2026-12-22T00:53:10Z",
+          "localizedDescription": "- Tests: the Linux capture test waits until the capture is reading (#2220)\n- Changelog, roadmap and a Discussions link: #2208, #2210 to #2213, #2217 (#2219)\n- Tests: macOS media stream tests wait longer on a busy machine (#2218)\n- Display: message banner size, text size and colours (#2217)\n- Pet: a screen face look, a tap that fills the screen, and a full-disk reaction (#2207) (#2208)\n- Settings: the night screen's options are all in Night mode (#2212) (#2216)\n- iOS: no screen video in the panel, long pastes, battery docs (#2211)\n- Changelog and roadmap: #2204, #2206 and the Pet screen face (#2207) (#2209)\n- News feeds: an item's own title wins over an earlier media:title (#2206)\n- Android panel: show the app's version in the All pages overview (#2199) (#2204)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.44/PhoneBox.ipa",
+          "size": 4906905,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.43",
           "buildVersion": "43",
           "date": "2026-12-21T15:51:16Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.35/PhoneBox.ipa",
           "size": 4739955,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.34",
-          "buildVersion": "34",
-          "date": "2026-12-18T13:04:30Z",
-          "localizedDescription": "- Roadmap: merges of 2026-12-18 midday, WorkBuddy plan, VGN batteries, flaky tests fixed (#1987)\n- Linux packages: the launcher opens Settings when it starts the agent (#1982)\n- Add GitHub Copilot as an opt-in quota provider (#1926)\n- News feeds: no date when a non-ASCII digit is in the seconds or the offset (#1985)\n- Tests: three flaky agent tests (Discord pass, WorkBuddy stamp, chatty MQTT topic) (#1983)\n- Synced lyrics: a Lyric style option with four looks (Thread, Sing, Neon, Scroll) and script-aware words (#1971)\n- macOS: the audio device widgets list and control Core Audio devices (#1956) (#1959)\n- Android: recover when WebView stalls loading packaged scripts (#1920)\n- AI quotas and CodexBar: draw the cards again only when they change (#1976) (#1978)\n- Roadmap: follow-ups of the 2026-12-18 merges, new contributions and requests (#1977)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.34/PhoneBox.ipa",
-          "size": 4628697,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.43",
-      "versionDate": "2026-12-21T15:51:16Z",
-      "versionDescription": "- Changelog and roadmap: the 2026-12-21 afternoon merges and requests (#2176)\n- WorkBuddy: one compatibility layer reads workspace-display-names.json, by its schema version (#2156)\n- Bump @playwright/test from 1.66.0 to 1.66.1 in /tools/ui-tests (#2171)\n- Bump the tests group with 3 updates (#2172)\n- macOS audio devices: a device Core Audio cannot read marks the listing incomplete, so \"Unmute microphones\" keeps its record (#1959 follow-up) (#2173)\n- Apps (this device): badges get a screen-reader label; changelog and roadmap after 0.12.0 (#2170)\n- Plugins: a staged folder move that fails with an IO error is tried twice more (#2154)\n- Local-file cover: one lookup per song for both readers, legacy ~/Dropbox and linked cloud folders skipped, PRIVACY.md wording (#1756 follow-ups) (#2166)\n- Claude Code: keep prompts waiting while the phone is away (#2167)\n- Scoop and winget manifests for 0.12.0",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.43/PhoneBox.ipa",
-      "size": 4873976
+      "version": "0.1.0.44",
+      "versionDate": "2026-12-22T00:53:10Z",
+      "versionDescription": "- Tests: the Linux capture test waits until the capture is reading (#2220)\n- Changelog, roadmap and a Discussions link: #2208, #2210 to #2213, #2217 (#2219)\n- Tests: macOS media stream tests wait longer on a busy machine (#2218)\n- Display: message banner size, text size and colours (#2217)\n- Pet: a screen face look, a tap that fills the screen, and a full-disk reaction (#2207) (#2208)\n- Settings: the night screen's options are all in Night mode (#2212) (#2216)\n- iOS: no screen video in the panel, long pastes, battery docs (#2211)\n- Changelog and roadmap: #2204, #2206 and the Pet screen face (#2207) (#2209)\n- News feeds: an item's own title wins over an earlier media:title (#2206)\n- Android panel: show the app's version in the All pages overview (#2199) (#2204)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.44/PhoneBox.ipa",
+      "size": 4906905
     }
   ],
   "news": []
