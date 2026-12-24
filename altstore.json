@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.50",
+          "buildVersion": "50",
+          "date": "2026-12-24T06:27:09Z",
+          "localizedDescription": "- Changelog and roadmap: the panel's time, old WebViews, GitHub, quotas (#2348)\n- Quotas: try every address, also when the time for connecting ran out (#2347)\n- Panel: calendars, due dates, reset times and ages follow the computer's clock too (#2345)\n- Old WebViews: write out the selectors Chromium 80 drops (#2339)\n- GitHub: ask only while a widget or a rule uses the answer (#2343)\n- Changelog and roadmap: the panel's clocks, hidden limits, the settings file, battery care (#2342)\n- Panel: the clocks follow the computer when the phone's clock is off (#2341)\n- AI quotas: hide individual usage limits per widget (#2337)\n- Settings: a test finds any key or token that would leave the computer (#2338)\n- Tests: the notification icon test waits for the icons to go (#2336)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.50/PhoneBox.ipa",
+          "size": 5059264,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.46",
           "buildVersion": "46",
           "date": "2026-12-22T23:27:08Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.38/PhoneBox.ipa",
           "size": 4823435,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.37",
-          "buildVersion": "37",
-          "date": "2026-12-19T12:35:11Z",
-          "localizedDescription": "- Release 0.11.8 (#2069)\n- WorkBuddy: judge a chat's end from its transcript when the status file is silent (finishes #2066) (#2068)\n- Hardening: phone trust, local port and update checks (#2067)\n- Docs: official downloads only; warn about a copy-cat site (#2065)\n- WorkBuddy: resolve elicitation and approval ids without an edition prefix (also fixes the edition filter and badges the CN chat) (#2063)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.37/PhoneBox.ipa",
-          "size": 4812238,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.46",
-      "versionDate": "2026-12-22T23:27:08Z",
-      "versionDescription": "- Release 0.13.0 (#2265)\n- AI quotas: a widget can hide single accounts of a provider with hiddenAccounts (#2141) (#2143)\n- HaStream tests: the late snapshot waits for the test, not for a time (#2266)\n- Docs: running the agent on a Synology NAS (#2264)\n- Audio outputs can be left out of the Control Deck widgets (#2091)\n- Settings: read CSV feeds with spaced quotes and empty categories (#2263)\n- Linux: follow the computer lock and monitor power-off for the USB panel (#1824) (#2257)\n- Open an app's call screen when it rings over the panel (#2112) (#2222)\n- Tray: correct the French labels (#2262)\n- Add StepFun Step Plan quota provider (#2242)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.46/PhoneBox.ipa",
-      "size": 4957639
+      "version": "0.1.0.50",
+      "versionDate": "2026-12-24T06:27:09Z",
+      "versionDescription": "- Changelog and roadmap: the panel's time, old WebViews, GitHub, quotas (#2348)\n- Quotas: try every address, also when the time for connecting ran out (#2347)\n- Panel: calendars, due dates, reset times and ages follow the computer's clock too (#2345)\n- Old WebViews: write out the selectors Chromium 80 drops (#2339)\n- GitHub: ask only while a widget or a rule uses the answer (#2343)\n- Changelog and roadmap: the panel's clocks, hidden limits, the settings file, battery care (#2342)\n- Panel: the clocks follow the computer when the phone's clock is off (#2341)\n- AI quotas: hide individual usage limits per widget (#2337)\n- Settings: a test finds any key or token that would leave the computer (#2338)\n- Tests: the notification icon test waits for the icons to go (#2336)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.50/PhoneBox.ipa",
+      "size": 5059264
     }
   ],
   "news": []
