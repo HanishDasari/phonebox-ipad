@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.51",
+          "buildVersion": "51",
+          "date": "2026-12-24T19:00:20Z",
+          "localizedDescription": "- DSH: the conversation on the phone (#2335)\n- Calendar: an all-day event that ends on its start date lasts that day (#2394)\n- WorkBuddy: the permission hook covers both editions, CN and Global (#2388)\n- Internet box history: only what the widget shows, and a failure stays its own (#2390)\n- README: the Windows installer first, in all 25 languages (#2392)\n- Changelog and roadmap: GitHub hosts, Internet box, offline layouts, screen readers (#2387)\n- Panel: the player, the volume and the counter have names for screen readers (#2383)\n- Community add-ons: Music Deck 2.0.0 (#2384)\n- Tests: waits that could stand still have a limit (#2385)\n- llama-swap: asked only while something reads it (#2382)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.51/PhoneBox.ipa",
+          "size": 5116053,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.50",
           "buildVersion": "50",
           "date": "2026-12-24T06:27:09Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.39/PhoneBox.ipa",
           "size": 4830826,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.38",
-          "buildVersion": "38",
-          "date": "2026-12-19T21:31:48Z",
-          "localizedDescription": "- Translations: refuse an unknown option in tools/merge-translations.js, and count only what Export saves (#2086)\n- Changelog and roadmap: the merges of 2026-12-19 after 0.11.8 (#2085)\n- Two flaky UI tests: battery care setup time, and a resize before fullscreenchange (#2084)\n- Shared quota reader: the last card comes back when shown again, a refusal per key (#2078)\n- Translations: context notes, an export of the corrections, and tools/merge-translations.js to turn it into a pull request (#2083)\n- Battery care: say when Android already limits charging (#2081)\n- Scoop and winget manifests for 0.11.8\n- Settings: a select option saved as a number no longer breaks the Pages editor (#2074)\n- Support fullscreen video in Android web page widgets (#2077)\n- Mac calendars: a removed calendar is missing, no option-like ids, the 20 limit (#2075)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.38/PhoneBox.ipa",
-          "size": 4823435,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.50",
-      "versionDate": "2026-12-24T06:27:09Z",
-      "versionDescription": "- Changelog and roadmap: the panel's time, old WebViews, GitHub, quotas (#2348)\n- Quotas: try every address, also when the time for connecting ran out (#2347)\n- Panel: calendars, due dates, reset times and ages follow the computer's clock too (#2345)\n- Old WebViews: write out the selectors Chromium 80 drops (#2339)\n- GitHub: ask only while a widget or a rule uses the answer (#2343)\n- Changelog and roadmap: the panel's clocks, hidden limits, the settings file, battery care (#2342)\n- Panel: the clocks follow the computer when the phone's clock is off (#2341)\n- AI quotas: hide individual usage limits per widget (#2337)\n- Settings: a test finds any key or token that would leave the computer (#2338)\n- Tests: the notification icon test waits for the icons to go (#2336)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.50/PhoneBox.ipa",
-      "size": 5059264
+      "version": "0.1.0.51",
+      "versionDate": "2026-12-24T19:00:20Z",
+      "versionDescription": "- DSH: the conversation on the phone (#2335)\n- Calendar: an all-day event that ends on its start date lasts that day (#2394)\n- WorkBuddy: the permission hook covers both editions, CN and Global (#2388)\n- Internet box history: only what the widget shows, and a failure stays its own (#2390)\n- README: the Windows installer first, in all 25 languages (#2392)\n- Changelog and roadmap: GitHub hosts, Internet box, offline layouts, screen readers (#2387)\n- Panel: the player, the volume and the counter have names for screen readers (#2383)\n- Community add-ons: Music Deck 2.0.0 (#2384)\n- Tests: waits that could stand still have a limit (#2385)\n- llama-swap: asked only while something reads it (#2382)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.51/PhoneBox.ipa",
+      "size": 5116053
     }
   ],
   "news": []
