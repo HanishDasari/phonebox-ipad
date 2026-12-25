@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.53",
+          "buildVersion": "53",
+          "date": "2026-12-25T18:58:17Z",
+          "localizedDescription": "- Disk read and write speed as metrics (#1630) (#2486)\n- Android: the panel starts again when the WebView loses the graphics chip (#2481)\n- Custom HTML: know whether the computer answers, and wake it (#1511) (#2484)\n- Cameras: fewer ffmpeg threads, so the live picture is not a second late (#2488)\n- Community add-ons: add Nesty, a Pet character (#2489)\n- CPU details: a widget for the processor (#1013) (#2478)\n- E-ink: a High contrast choice (#2273) (#2477)\n- Application mixer: route exactly the row's streams (#2009) (#2474)\n- AI sessions: a Summary layout (#1580) (#2473)\n- Now playing: choose which of the computer's apps count (#1826) (#2471)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.53/PhoneBox.ipa",
+          "size": 5215835,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.51",
           "buildVersion": "51",
           "date": "2026-12-24T19:00:20Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.40/PhoneBox.ipa",
           "size": 4831863,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.39",
-          "buildVersion": "39",
-          "date": "2026-12-20T05:21:55Z",
-          "localizedDescription": "- Changelog and roadmap: the 2026-12-19 evening merges and new requests (#2098)\n- Show OpenCode conversations in AI sessions with opt-in sharing (#2064)\n- Settings: an empty quota key from Apply JSON is a removal (#2092)\n- Finished message: an optional full-screen card (#2076) (#2082)\n- Lyrics: every search within five seconds before a twenty-second match (#1797 follow-up) (#2096)\n- Docs: a removed key stays in config.json.bak until the next save (#2095)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.39/PhoneBox.ipa",
-          "size": 4830826,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.51",
-      "versionDate": "2026-12-24T19:00:20Z",
-      "versionDescription": "- DSH: the conversation on the phone (#2335)\n- Calendar: an all-day event that ends on its start date lasts that day (#2394)\n- WorkBuddy: the permission hook covers both editions, CN and Global (#2388)\n- Internet box history: only what the widget shows, and a failure stays its own (#2390)\n- README: the Windows installer first, in all 25 languages (#2392)\n- Changelog and roadmap: GitHub hosts, Internet box, offline layouts, screen readers (#2387)\n- Panel: the player, the volume and the counter have names for screen readers (#2383)\n- Community add-ons: Music Deck 2.0.0 (#2384)\n- Tests: waits that could stand still have a limit (#2385)\n- llama-swap: asked only while something reads it (#2382)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.51/PhoneBox.ipa",
-      "size": 5116053
+      "version": "0.1.0.53",
+      "versionDate": "2026-12-25T18:58:17Z",
+      "versionDescription": "- Disk read and write speed as metrics (#1630) (#2486)\n- Android: the panel starts again when the WebView loses the graphics chip (#2481)\n- Custom HTML: know whether the computer answers, and wake it (#1511) (#2484)\n- Cameras: fewer ffmpeg threads, so the live picture is not a second late (#2488)\n- Community add-ons: add Nesty, a Pet character (#2489)\n- CPU details: a widget for the processor (#1013) (#2478)\n- E-ink: a High contrast choice (#2273) (#2477)\n- Application mixer: route exactly the row's streams (#2009) (#2474)\n- AI sessions: a Summary layout (#1580) (#2473)\n- Now playing: choose which of the computer's apps count (#1826) (#2471)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.53/PhoneBox.ipa",
+      "size": 5215835
     }
   ],
   "news": []
