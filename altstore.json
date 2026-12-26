@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.55",
+          "buildVersion": "55",
+          "date": "2026-12-26T13:40:28Z",
+          "localizedDescription": "- All apps: favourites with a star on the phone (#947) (#2535)\n- Rules: the night action can also turn the phone's screen off (#944) (#2536)\n- Tests: closing a test web server can no longer hang the run (#2538)\n- Smart Stack: a pet that fills the screen no longer keeps the stack's hidden cards read (#2537)\n- Changelog and roadmap: phone mic key, listening after an interruption, session tap on a Mac, swapping widgets (#2534)\n- AI sessions: a tap on a session's message brings its window to the front on macOS too (#2532)\n- Layout editor: widgets of different sizes in one row or column can swap places (#2533)\n- Phone mic: a key that switches it on and off (#2531)\n- Listen to PC audio: go on after an interruption, and no overlapping sound after a stall (#2530) (#2530)\n- Volume keys: an option to reverse them (#2529) (#2529)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.55/PhoneBox.ipa",
+          "size": 5293505,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.54",
           "buildVersion": "54",
           "date": "2026-12-26T06:18:20Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.42/PhoneBox.ipa",
           "size": 4863839,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.41",
-          "buildVersion": "41",
-          "date": "2026-12-20T21:48:52Z",
-          "localizedDescription": "- Community add-ons: add PhoneBox Desk Pack (#2145)\n- Custom HTML spectrum: the agent tells a web address with the panel's whitespace (#1992 follow-up) (#2147)\n- News feeds: no date when a digit outside the BMP is in the seconds or the offset (#1985 follow-up) (#2146)\n- Live stream: a stuck read is reported only while it is still reading; the wait test waits for the wait (#2139) (#2144)\n- Live stream: a state read that never returns no longer stops every stream (#2139) (#2142)\n- Extra Claude Code folders: a \"No quota card\" option (#2128) (#2140)\n- Translations: a review of the whole French interface (1,171 texts) (#2135)\n- Changelog and roadmap: the 2026-12-20 evening merges and new requests (#2137)\n- Translations: tools/merge-translations.js finds a text shipped as its English (#2136)\n- NAS widget: Unraid servers, read-only (part 2 of #2089) (#2134)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.41/PhoneBox.ipa",
-          "size": 4862049,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.54",
-      "versionDate": "2026-12-26T06:18:20Z",
-      "versionDescription": "- Changelog and roadmap: Kodi, Huawei swipe lock, sooner start, how a notification is announced (#2519)\n- Notifications: message only or vibration only, as a choice (#2518)\n- Panel start: sooner with many pages (#2517)\n- Wake: open a swipe lock that ignores Android's own command (Huawei) (#2516)\n- Now playing: show what Kodi plays (off by default) (#2514)\n- Bambu camera test: a lost attempt is tried again (#2515)\n- Changelog and roadmap: QR pairing, unread mail from a sender, a lighter Pet (#2513)\n- Pet: much less work while nothing happens (#2512)\n- Wi-Fi ADB: pair with a QR code (#2317) (#2511)\n- Rules: there is unread mail from a sender (#981) (#2510)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.54/PhoneBox.ipa",
-      "size": 5286126
+      "version": "0.1.0.55",
+      "versionDate": "2026-12-26T13:40:28Z",
+      "versionDescription": "- All apps: favourites with a star on the phone (#947) (#2535)\n- Rules: the night action can also turn the phone's screen off (#944) (#2536)\n- Tests: closing a test web server can no longer hang the run (#2538)\n- Smart Stack: a pet that fills the screen no longer keeps the stack's hidden cards read (#2537)\n- Changelog and roadmap: phone mic key, listening after an interruption, session tap on a Mac, swapping widgets (#2534)\n- AI sessions: a tap on a session's message brings its window to the front on macOS too (#2532)\n- Layout editor: widgets of different sizes in one row or column can swap places (#2533)\n- Phone mic: a key that switches it on and off (#2531)\n- Listen to PC audio: go on after an interruption, and no overlapping sound after a stall (#2530) (#2530)\n- Volume keys: an option to reverse them (#2529) (#2529)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.55/PhoneBox.ipa",
+      "size": 5293505
     }
   ],
   "news": []
