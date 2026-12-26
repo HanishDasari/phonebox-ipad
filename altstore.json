@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.54",
+          "buildVersion": "54",
+          "date": "2026-12-26T06:18:20Z",
+          "localizedDescription": "- Changelog and roadmap: Kodi, Huawei swipe lock, sooner start, how a notification is announced (#2519)\n- Notifications: message only or vibration only, as a choice (#2518)\n- Panel start: sooner with many pages (#2517)\n- Wake: open a swipe lock that ignores Android's own command (Huawei) (#2516)\n- Now playing: show what Kodi plays (off by default) (#2514)\n- Bambu camera test: a lost attempt is tried again (#2515)\n- Changelog and roadmap: QR pairing, unread mail from a sender, a lighter Pet (#2513)\n- Pet: much less work while nothing happens (#2512)\n- Wi-Fi ADB: pair with a QR code (#2317) (#2511)\n- Rules: there is unread mail from a sender (#981) (#2510)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.54/PhoneBox.ipa",
+          "size": 5286126,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.53",
           "buildVersion": "53",
           "date": "2026-12-25T18:58:17Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.41/PhoneBox.ipa",
           "size": 4862049,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.40",
-          "buildVersion": "40",
-          "date": "2026-12-20T12:40:48Z",
-          "localizedDescription": "- Panel: remember a closed outdated-WebView notice on the device (#2107) (#2118)\n- Synced lyrics: more time for a slow LRCLIB answer and a shorter pause when it can't be reached (#2111) (#2117)\n- Fix Mali-G76 crash on Shortcuts page and main-process exit logging (#2093)\n- Games widget: fix narrow idle tabs, fractional VRAM and malformed play-time stats (#2106)\n- Settings: an empty Slack, Gitea or Trello token from Apply JSON is a removal (#2109)\n- AI quotas: the Overview card in the List layout keeps its details and footer (#1716) (#2110)\n- System widgets: list disks mounted at /mnt/cache, /mnt/c2 and the like, only /mnt/c is WSL's drive (#2116)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.40/PhoneBox.ipa",
-          "size": 4831863,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.53",
-      "versionDate": "2026-12-25T18:58:17Z",
-      "versionDescription": "- Disk read and write speed as metrics (#1630) (#2486)\n- Android: the panel starts again when the WebView loses the graphics chip (#2481)\n- Custom HTML: know whether the computer answers, and wake it (#1511) (#2484)\n- Cameras: fewer ffmpeg threads, so the live picture is not a second late (#2488)\n- Community add-ons: add Nesty, a Pet character (#2489)\n- CPU details: a widget for the processor (#1013) (#2478)\n- E-ink: a High contrast choice (#2273) (#2477)\n- Application mixer: route exactly the row's streams (#2009) (#2474)\n- AI sessions: a Summary layout (#1580) (#2473)\n- Now playing: choose which of the computer's apps count (#1826) (#2471)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.53/PhoneBox.ipa",
-      "size": 5215835
+      "version": "0.1.0.54",
+      "versionDate": "2026-12-26T06:18:20Z",
+      "versionDescription": "- Changelog and roadmap: Kodi, Huawei swipe lock, sooner start, how a notification is announced (#2519)\n- Notifications: message only or vibration only, as a choice (#2518)\n- Panel start: sooner with many pages (#2517)\n- Wake: open a swipe lock that ignores Android's own command (Huawei) (#2516)\n- Now playing: show what Kodi plays (off by default) (#2514)\n- Bambu camera test: a lost attempt is tried again (#2515)\n- Changelog and roadmap: QR pairing, unread mail from a sender, a lighter Pet (#2513)\n- Pet: much less work while nothing happens (#2512)\n- Wi-Fi ADB: pair with a QR code (#2317) (#2511)\n- Rules: there is unread mail from a sender (#981) (#2510)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.54/PhoneBox.ipa",
+      "size": 5286126
     }
   ],
   "news": []
