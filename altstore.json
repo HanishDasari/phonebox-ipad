@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.57",
+          "buildVersion": "57",
+          "date": "2026-12-27T06:05:01Z",
+          "localizedDescription": "- Now playing: show what a Sonos speaker plays (read only) (#2574)\n- Task board: Jira Cloud as a read-only source (#2579)\n- Synced lyrics: three more styles, Poster, Flash and Vinyl (#1974)\n- Settings: find settings by their labels and headings (#2577)\n- Lights: send a change only to the light the panel showed (#2585)\n- Scoop and winget manifests for 0.13.3\n- Release 0.13.3 (#2595)\n- Permission cards: longer requests are shown whole (#2594)\n- Control Deck: run Streamer.bot actions, picked from its own list (#2575)\n- Codex: active sessions no longer disappear when Windows delays a file's write time (#2586)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.57/PhoneBox.ipa",
+          "size": 5379680,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.55",
           "buildVersion": "55",
           "date": "2026-12-26T13:40:28Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.43/PhoneBox.ipa",
           "size": 4873976,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.42",
-          "buildVersion": "42",
-          "date": "2026-12-21T05:57:24Z",
-          "localizedDescription": "- Merge fix/quota-card-flash-tests into main\n- Record local agent, Android, Python and UI coverage reports\n- Reduce repeated state reads and panel startup work, and add cross-project coverage checks\n- Tap sound: a chime no longer shortens the 20 s awake window a tap opened (#2011 follow-up) (#2149)\n- Changelog and roadmap: the 2026-12-20 night merges and requests (#2148)\n- Tests: exercise the quota list redraw and unchanged 30 s tick (#1976)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.42/PhoneBox.ipa",
-          "size": 4863839,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.55",
-      "versionDate": "2026-12-26T13:40:28Z",
-      "versionDescription": "- All apps: favourites with a star on the phone (#947) (#2535)\n- Rules: the night action can also turn the phone's screen off (#944) (#2536)\n- Tests: closing a test web server can no longer hang the run (#2538)\n- Smart Stack: a pet that fills the screen no longer keeps the stack's hidden cards read (#2537)\n- Changelog and roadmap: phone mic key, listening after an interruption, session tap on a Mac, swapping widgets (#2534)\n- AI sessions: a tap on a session's message brings its window to the front on macOS too (#2532)\n- Layout editor: widgets of different sizes in one row or column can swap places (#2533)\n- Phone mic: a key that switches it on and off (#2531)\n- Listen to PC audio: go on after an interruption, and no overlapping sound after a stall (#2530) (#2530)\n- Volume keys: an option to reverse them (#2529) (#2529)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.55/PhoneBox.ipa",
-      "size": 5293505
+      "version": "0.1.0.57",
+      "versionDate": "2026-12-27T06:05:01Z",
+      "versionDescription": "- Now playing: show what a Sonos speaker plays (read only) (#2574)\n- Task board: Jira Cloud as a read-only source (#2579)\n- Synced lyrics: three more styles, Poster, Flash and Vinyl (#1974)\n- Settings: find settings by their labels and headings (#2577)\n- Lights: send a change only to the light the panel showed (#2585)\n- Scoop and winget manifests for 0.13.3\n- Release 0.13.3 (#2595)\n- Permission cards: longer requests are shown whole (#2594)\n- Control Deck: run Streamer.bot actions, picked from its own list (#2575)\n- Codex: active sessions no longer disappear when Windows delays a file's write time (#2586)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.57/PhoneBox.ipa",
+      "size": 5379680
     }
   ],
   "news": []
