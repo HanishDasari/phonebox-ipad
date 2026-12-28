@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.61",
+          "buildVersion": "61",
+          "date": "2026-12-28T22:51:37Z",
+          "localizedDescription": "- Settings › Display: thick sliders, as an option (#2707)\n- NAS widget: the CPU tile says it is a cluster's busiest node; room for a g in song titles (#2705)\n- Roadmap: the monitor follows the room's light; Google Play without Contacts (#2708)\n- Now playing: an app left out during a failed reading stays left out (#2704)\n- Control Deck: hold the emergency buttons to activate them, as an option (#2692)\n- OBS mixer: choose which sources to show, and their order (#2693)\n- Media remote: playback position with seeking, as an option (#2702)\n- Android: the app for Google Play does without Contacts (#2698)\n- WorkBuddy card test: the demo's own frames no longer take the card away (#2700)\n- Roadmap: Proxmox confirmed, Slack actions claimed, Homebrew and scrcpy done (#2701)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.61/PhoneBox.ipa",
+          "size": 5462350,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.60",
           "buildVersion": "60",
           "date": "2026-12-28T07:07:57Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.46/PhoneBox.ipa",
           "size": 4957639,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.45",
-          "buildVersion": "45",
-          "date": "2026-12-22T14:34:39Z",
-          "localizedDescription": "- HaStream tests: assert the counted failures, not the connects (#2240)\n- Synced lyrics: a small seek always moves the word's fill (#2239)\n- Antigravity: permission prompts on the phone, off by default (#1244, #215) (#2079)\n- Synced lyrics: reset the fetcher when going idle so the same track retries (#2197)\n- Disk used: send a unique volume id so mounts sharing a label stay separate (#2193)\n- Roadmap: StepFun quota (#2237) (#2238)\n- Changelog and roadmap: #2213, #2215, #2230, #2232 and #2235 (#2236)\n- WorkBuddy: a chat's context size in its session details (#2215)\n- Home Assistant: read only the widgets' entities over the WebSocket API (#2186) (#2232)\n- OBS mixer: list only inputs with audio (#2233) (#2235)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.45/PhoneBox.ipa",
-          "size": 4927688,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.60",
-      "versionDate": "2026-12-28T07:07:57Z",
-      "versionDescription": "- Roadmap: what came in since 0.13.5, and Google Play (#2659)\n- Reject screen-control taps when DisplayLayout has no recorded layout (#2653)\n- Chunk long camera keyboard input, reseed before paste, and isolate explicit keys (#2656)\n- Use initial spread for two-finger scroll/zoom and track pad button pointer owner (#2657)\n- Isolate TrackpadHandler misplaced state per phone and socket button release (#2652)\n- Bound browser screen-video MSE queue with read backpressure (#2655)\n- Skip install-folder .old cleanup on packaged installs (#2651)\n- Add custom colour option for single-series Chart widget (#2649)\n- Use deterministic frame timestamps in two-finger fling UI tests (#2658)\n- Add write idle deadline and fallback bounds check to ScreenVideo (#2654)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.60/PhoneBox.ipa",
-      "size": 5442168
+      "version": "0.1.0.61",
+      "versionDate": "2026-12-28T22:51:37Z",
+      "versionDescription": "- Settings › Display: thick sliders, as an option (#2707)\n- NAS widget: the CPU tile says it is a cluster's busiest node; room for a g in song titles (#2705)\n- Roadmap: the monitor follows the room's light; Google Play without Contacts (#2708)\n- Now playing: an app left out during a failed reading stays left out (#2704)\n- Control Deck: hold the emergency buttons to activate them, as an option (#2692)\n- OBS mixer: choose which sources to show, and their order (#2693)\n- Media remote: playback position with seeking, as an option (#2702)\n- Android: the app for Google Play does without Contacts (#2698)\n- WorkBuddy card test: the demo's own frames no longer take the card away (#2700)\n- Roadmap: Proxmox confirmed, Slack actions claimed, Homebrew and scrcpy done (#2701)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.61/PhoneBox.ipa",
+      "size": 5462350
     }
   ],
   "news": []
