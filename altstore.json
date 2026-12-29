@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.62",
+          "buildVersion": "62",
+          "date": "2026-12-29T07:33:04Z",
+          "localizedDescription": "- Stocks: Korean and Taiwanese symbols, and Yahoo as an optional quote source (#2524)\n- Spotify library: an optional search that opens Spotify's web page (#2724)\n- Rain radar: the last two hours around your weather location (#2648)\n- Page titles: a typed title stays as typed; a template's title follows the language (#2633)\n- WorkBuddy: a row says what it waits for, and a fourth light for prompts that need you (#2675)\n- Pushed value: an entry with a web address can open on the computer (#2497)\n- Control Deck: the playback position reads as time, not as raw seconds (#2721)\n- Display brightness: the monitor can follow the room's light (#2718)\n- Metric tile: the GPU tile can draw its memory as a second line (#2687)\n- Roadmap: room light and Logitech to try; more time for a Plex test (#2722)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.62/PhoneBox.ipa",
+          "size": 5496101,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.61",
           "buildVersion": "61",
           "date": "2026-12-28T22:51:37Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.50/PhoneBox.ipa",
           "size": 5059264,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.46",
-          "buildVersion": "46",
-          "date": "2026-12-22T23:27:08Z",
-          "localizedDescription": "- Release 0.13.0 (#2265)\n- AI quotas: a widget can hide single accounts of a provider with hiddenAccounts (#2141) (#2143)\n- HaStream tests: the late snapshot waits for the test, not for a time (#2266)\n- Docs: running the agent on a Synology NAS (#2264)\n- Audio outputs can be left out of the Control Deck widgets (#2091)\n- Settings: read CSV feeds with spaced quotes and empty categories (#2263)\n- Linux: follow the computer lock and monitor power-off for the USB panel (#1824) (#2257)\n- Open an app's call screen when it rings over the panel (#2112) (#2222)\n- Tray: correct the French labels (#2262)\n- Add StepFun Step Plan quota provider (#2242)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.46/PhoneBox.ipa",
-          "size": 4957639,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.61",
-      "versionDate": "2026-12-28T22:51:37Z",
-      "versionDescription": "- Settings › Display: thick sliders, as an option (#2707)\n- NAS widget: the CPU tile says it is a cluster's busiest node; room for a g in song titles (#2705)\n- Roadmap: the monitor follows the room's light; Google Play without Contacts (#2708)\n- Now playing: an app left out during a failed reading stays left out (#2704)\n- Control Deck: hold the emergency buttons to activate them, as an option (#2692)\n- OBS mixer: choose which sources to show, and their order (#2693)\n- Media remote: playback position with seeking, as an option (#2702)\n- Android: the app for Google Play does without Contacts (#2698)\n- WorkBuddy card test: the demo's own frames no longer take the card away (#2700)\n- Roadmap: Proxmox confirmed, Slack actions claimed, Homebrew and scrcpy done (#2701)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.61/PhoneBox.ipa",
-      "size": 5462350
+      "version": "0.1.0.62",
+      "versionDate": "2026-12-29T07:33:04Z",
+      "versionDescription": "- Stocks: Korean and Taiwanese symbols, and Yahoo as an optional quote source (#2524)\n- Spotify library: an optional search that opens Spotify's web page (#2724)\n- Rain radar: the last two hours around your weather location (#2648)\n- Page titles: a typed title stays as typed; a template's title follows the language (#2633)\n- WorkBuddy: a row says what it waits for, and a fourth light for prompts that need you (#2675)\n- Pushed value: an entry with a web address can open on the computer (#2497)\n- Control Deck: the playback position reads as time, not as raw seconds (#2721)\n- Display brightness: the monitor can follow the room's light (#2718)\n- Metric tile: the GPU tile can draw its memory as a second line (#2687)\n- Roadmap: room light and Logitech to try; more time for a Plex test (#2722)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.62/PhoneBox.ipa",
+      "size": 5496101
     }
   ],
   "news": []
