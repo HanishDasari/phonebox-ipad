@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.63",
+          "buildVersion": "63",
+          "date": "2026-12-29T20:24:35Z",
+          "localizedDescription": "- Release 0.13.9 (#2800)\n- Now playing: vinyl record, progress ring and cassette (#2789)\n- Tiles theme, part 2: the shortcut keys (#2786)\n- Rules: the sentence says an always rule's wait and the hold the agent applies (#2788)\n- Roadmap: follow-ups done after 0.13.8; steadier finish card test (#2785)\n- Now playing: Amazon Music by its name (#2766)\n- Settings: browser list order, Revoke recovery and pairing expiry (#2780)\n- Settings: clean up displaced dialogs, and end a Wi-Fi pairing on time (#2782)\n- Tiles theme, part 1: colours, cards and a light side (#2779)\n- Rules: tidy doubled full stops only at generated clause boundaries (#2767)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.63/PhoneBox.ipa",
+          "size": 5552163,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.62",
           "buildVersion": "62",
           "date": "2026-12-29T07:33:04Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.51/PhoneBox.ipa",
           "size": 5116053,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.50",
-          "buildVersion": "50",
-          "date": "2026-12-24T06:27:09Z",
-          "localizedDescription": "- Changelog and roadmap: the panel's time, old WebViews, GitHub, quotas (#2348)\n- Quotas: try every address, also when the time for connecting ran out (#2347)\n- Panel: calendars, due dates, reset times and ages follow the computer's clock too (#2345)\n- Old WebViews: write out the selectors Chromium 80 drops (#2339)\n- GitHub: ask only while a widget or a rule uses the answer (#2343)\n- Changelog and roadmap: the panel's clocks, hidden limits, the settings file, battery care (#2342)\n- Panel: the clocks follow the computer when the phone's clock is off (#2341)\n- AI quotas: hide individual usage limits per widget (#2337)\n- Settings: a test finds any key or token that would leave the computer (#2338)\n- Tests: the notification icon test waits for the icons to go (#2336)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.50/PhoneBox.ipa",
-          "size": 5059264,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.62",
-      "versionDate": "2026-12-29T07:33:04Z",
-      "versionDescription": "- Stocks: Korean and Taiwanese symbols, and Yahoo as an optional quote source (#2524)\n- Spotify library: an optional search that opens Spotify's web page (#2724)\n- Rain radar: the last two hours around your weather location (#2648)\n- Page titles: a typed title stays as typed; a template's title follows the language (#2633)\n- WorkBuddy: a row says what it waits for, and a fourth light for prompts that need you (#2675)\n- Pushed value: an entry with a web address can open on the computer (#2497)\n- Control Deck: the playback position reads as time, not as raw seconds (#2721)\n- Display brightness: the monitor can follow the room's light (#2718)\n- Metric tile: the GPU tile can draw its memory as a second line (#2687)\n- Roadmap: room light and Logitech to try; more time for a Plex test (#2722)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.62/PhoneBox.ipa",
-      "size": 5496101
+      "version": "0.1.0.63",
+      "versionDate": "2026-12-29T20:24:35Z",
+      "versionDescription": "- Release 0.13.9 (#2800)\n- Now playing: vinyl record, progress ring and cassette (#2789)\n- Tiles theme, part 2: the shortcut keys (#2786)\n- Rules: the sentence says an always rule's wait and the hold the agent applies (#2788)\n- Roadmap: follow-ups done after 0.13.8; steadier finish card test (#2785)\n- Now playing: Amazon Music by its name (#2766)\n- Settings: browser list order, Revoke recovery and pairing expiry (#2780)\n- Settings: clean up displaced dialogs, and end a Wi-Fi pairing on time (#2782)\n- Tiles theme, part 1: colours, cards and a light side (#2779)\n- Rules: tidy doubled full stops only at generated clause boundaries (#2767)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.63/PhoneBox.ipa",
+      "size": 5552163
     }
   ],
   "news": []
