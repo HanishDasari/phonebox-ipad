@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.64",
+          "buildVersion": "64",
+          "date": "2026-12-30T06:59:13Z",
+          "localizedDescription": "- fix(github-panel): 筛选胶囊可点击过滤 & 通知列表可滚动 (#2728)\n- USB: keep the phone connected to the active Windows session (#2810)\n- Android: use fixed orientation when system auto-rotate is off (#2807) (#2811)\n- Computer: the Touch Bar — transport, position and volume in one slim strip (#2751)\n- Panel: sample boot watchdog visibility changes between checks (#2808)\n- workbuddy-today: stack the label and the live count on two lines (#2812)\n- ci: cache the Gradle distribution and retry interrupted downloads on Windows (#2809)\n- Display: pages one below the other, as a choice (#2790)\n- Wi-Fi pairing: one button for every step, and a new code in the same window (#2799)\n- Panel: taps no longer wait after a cold start, and two quick taps both count (#2802)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.64/PhoneBox.ipa",
+          "size": 5563122,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.63",
           "buildVersion": "63",
           "date": "2026-12-29T20:24:35Z",
@@ -106,22 +115,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.53/PhoneBox.ipa",
           "size": 5215835,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.51",
-          "buildVersion": "51",
-          "date": "2026-12-24T19:00:20Z",
-          "localizedDescription": "- DSH: the conversation on the phone (#2335)\n- Calendar: an all-day event that ends on its start date lasts that day (#2394)\n- WorkBuddy: the permission hook covers both editions, CN and Global (#2388)\n- Internet box history: only what the widget shows, and a failure stays its own (#2390)\n- README: the Windows installer first, in all 25 languages (#2392)\n- Changelog and roadmap: GitHub hosts, Internet box, offline layouts, screen readers (#2387)\n- Panel: the player, the volume and the counter have names for screen readers (#2383)\n- Community add-ons: Music Deck 2.0.0 (#2384)\n- Tests: waits that could stand still have a limit (#2385)\n- llama-swap: asked only while something reads it (#2382)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.51/PhoneBox.ipa",
-          "size": 5116053,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.63",
-      "versionDate": "2026-12-29T20:24:35Z",
-      "versionDescription": "- Release 0.13.9 (#2800)\n- Now playing: vinyl record, progress ring and cassette (#2789)\n- Tiles theme, part 2: the shortcut keys (#2786)\n- Rules: the sentence says an always rule's wait and the hold the agent applies (#2788)\n- Roadmap: follow-ups done after 0.13.8; steadier finish card test (#2785)\n- Now playing: Amazon Music by its name (#2766)\n- Settings: browser list order, Revoke recovery and pairing expiry (#2780)\n- Settings: clean up displaced dialogs, and end a Wi-Fi pairing on time (#2782)\n- Tiles theme, part 1: colours, cards and a light side (#2779)\n- Rules: tidy doubled full stops only at generated clause boundaries (#2767)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.63/PhoneBox.ipa",
-      "size": 5552163
+      "version": "0.1.0.64",
+      "versionDate": "2026-12-30T06:59:13Z",
+      "versionDescription": "- fix(github-panel): 筛选胶囊可点击过滤 & 通知列表可滚动 (#2728)\n- USB: keep the phone connected to the active Windows session (#2810)\n- Android: use fixed orientation when system auto-rotate is off (#2807) (#2811)\n- Computer: the Touch Bar — transport, position and volume in one slim strip (#2751)\n- Panel: sample boot watchdog visibility changes between checks (#2808)\n- workbuddy-today: stack the label and the live count on two lines (#2812)\n- ci: cache the Gradle distribution and retry interrupted downloads on Windows (#2809)\n- Display: pages one below the other, as a choice (#2790)\n- Wi-Fi pairing: one button for every step, and a new code in the same window (#2799)\n- Panel: taps no longer wait after a cold start, and two quick taps both count (#2802)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.64/PhoneBox.ipa",
+      "size": 5563122
     }
   ],
   "news": []
