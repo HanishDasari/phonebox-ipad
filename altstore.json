@@ -20,12 +20,19 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "PhoneBox scans the pairing QR code that your desktop agent shows.",
-          "NSLocalNetworkUsageDescription": "PhoneBox connects to your paired computer on the local network or Tailscale.",
-          "NSMicrophoneUsageDescription": "PhoneBox uses the microphone only while the Dictation widget is listening, to type what you say on your computer.",
-          "NSSpeechRecognitionUsageDescription": "PhoneBox turns what you say into text for the Dictation widget."
+          "NSLocalNetworkUsageDescription": "PhoneBox connects to your paired computer on the local network or Tailscale."
         }
       },
       "versions": [
+        {
+          "version": "0.1.0.67",
+          "buildVersion": "67",
+          "date": "2026-12-31T20:02:34Z",
+          "localizedDescription": "- Now playing: detect video playback, 16:9 frame and ±10s skip buttons (#2885)\n- docs(ios): document features, xtool builds and unsigned IPA install (#2894)\n- test(discord): remove screen-share test race and cover late share state (#2899)\n- Roadmap: a tile that opens a page on a tap (#2897) (#2898)\n- UI tests: no spec that counts console errors asks the real weather (#2896)\n- Page edge padding reaches the bottom edge while the page dots are hidden (#2893) (#2895)\n- Android: faster USB/Wi-Fi stream handoff without WifiLock or reconnect loops (#2881)\n- Lower Liquid Glass WebGL slow-frame fallback threshold to 50 ms (#2892)\n- Scoop, Homebrew and winget manifests for 0.13.11\n- Release 0.13.11 (#2891)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.67/PhoneBox.ipa",
+          "size": 5603074,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.0.66",
           "buildVersion": "66",
@@ -106,22 +113,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.55/PhoneBox.ipa",
           "size": 5293505,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.54",
-          "buildVersion": "54",
-          "date": "2026-12-26T06:18:20Z",
-          "localizedDescription": "- Changelog and roadmap: Kodi, Huawei swipe lock, sooner start, how a notification is announced (#2519)\n- Notifications: message only or vibration only, as a choice (#2518)\n- Panel start: sooner with many pages (#2517)\n- Wake: open a swipe lock that ignores Android's own command (Huawei) (#2516)\n- Now playing: show what Kodi plays (off by default) (#2514)\n- Bambu camera test: a lost attempt is tried again (#2515)\n- Changelog and roadmap: QR pairing, unread mail from a sender, a lighter Pet (#2513)\n- Pet: much less work while nothing happens (#2512)\n- Wi-Fi ADB: pair with a QR code (#2317) (#2511)\n- Rules: there is unread mail from a sender (#981) (#2510)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.54/PhoneBox.ipa",
-          "size": 5286126,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.66",
-      "versionDate": "2026-12-31T06:55:11Z",
-      "versionDescription": "- Google Play: automatic protection stays off, and the EU is chosen as a whole (#2861)\n- QuotaConnectTests: a slow connection on a busy machine no longer fails the test (#2859)\n- Scoop, Homebrew and winget manifests for 0.13.10\n- Release 0.13.10 (#2858)\n- Google Play: each release builds the bundle, and the steps that are left are written down (#2849)\n- One default settings file for Windows, Linux and macOS (#2846)\n- SonosTests: a late timer on a busy machine no longer fails the lookup test (#2847)\n- Jira, Linear and Todoist: their settings and readers move into their folders (#2844)\n- UI tests: the two specs that allow no console errors fake the weather (#2845)\n- Integrations describe themselves in one place: Jira, Linear and Todoist (#2843)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.66/PhoneBox.ipa",
-      "size": 5585385
+      "version": "0.1.0.67",
+      "versionDate": "2026-12-31T20:02:34Z",
+      "versionDescription": "- Now playing: detect video playback, 16:9 frame and ±10s skip buttons (#2885)\n- docs(ios): document features, xtool builds and unsigned IPA install (#2894)\n- test(discord): remove screen-share test race and cover late share state (#2899)\n- Roadmap: a tile that opens a page on a tap (#2897) (#2898)\n- UI tests: no spec that counts console errors asks the real weather (#2896)\n- Page edge padding reaches the bottom edge while the page dots are hidden (#2893) (#2895)\n- Android: faster USB/Wi-Fi stream handoff without WifiLock or reconnect loops (#2881)\n- Lower Liquid Glass WebGL slow-frame fallback threshold to 50 ms (#2892)\n- Scoop, Homebrew and winget manifests for 0.13.11\n- Release 0.13.11 (#2891)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.67/PhoneBox.ipa",
+      "size": 5603074
     }
   ],
   "news": []
