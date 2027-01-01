@@ -25,6 +25,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.68",
+          "buildVersion": "68",
+          "date": "2027-01-01T07:19:03Z",
+          "localizedDescription": "- Update README.md\n- Widgets read nothing while the panel is paused (#2924)\n- Roadmap: a needle meter and the Tape Deck theme (#2925) (#2926)\n- Settings: the setup guide keeps its search results and focus, and the drop highlight is right on a full page (#2923)\n- QUOTA-ARCHITECTURE: clarify how stale readings are detected (#2920)\n- Share chart and ring renderers without changing drawing (#2912)\n- Jellyfin: stop polling while the panel is idle (#2906)\n- PLUGINS-DESIGN: note that Settings preview skips marker recovery (#2919)\n- Settings: ignore superseded city-search responses (#1699 follow-up) (#2911)\n- Lights: stop polling while the panel is idle (#2907)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.68/PhoneBox.ipa",
+          "size": 5605049,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.67",
           "buildVersion": "67",
           "date": "2026-12-31T20:02:34Z",
@@ -104,22 +113,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.57/PhoneBox.ipa",
           "size": 5379680,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.55",
-          "buildVersion": "55",
-          "date": "2026-12-26T13:40:28Z",
-          "localizedDescription": "- All apps: favourites with a star on the phone (#947) (#2535)\n- Rules: the night action can also turn the phone's screen off (#944) (#2536)\n- Tests: closing a test web server can no longer hang the run (#2538)\n- Smart Stack: a pet that fills the screen no longer keeps the stack's hidden cards read (#2537)\n- Changelog and roadmap: phone mic key, listening after an interruption, session tap on a Mac, swapping widgets (#2534)\n- AI sessions: a tap on a session's message brings its window to the front on macOS too (#2532)\n- Layout editor: widgets of different sizes in one row or column can swap places (#2533)\n- Phone mic: a key that switches it on and off (#2531)\n- Listen to PC audio: go on after an interruption, and no overlapping sound after a stall (#2530) (#2530)\n- Volume keys: an option to reverse them (#2529) (#2529)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.55/PhoneBox.ipa",
-          "size": 5293505,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.67",
-      "versionDate": "2026-12-31T20:02:34Z",
-      "versionDescription": "- Now playing: detect video playback, 16:9 frame and ±10s skip buttons (#2885)\n- docs(ios): document features, xtool builds and unsigned IPA install (#2894)\n- test(discord): remove screen-share test race and cover late share state (#2899)\n- Roadmap: a tile that opens a page on a tap (#2897) (#2898)\n- UI tests: no spec that counts console errors asks the real weather (#2896)\n- Page edge padding reaches the bottom edge while the page dots are hidden (#2893) (#2895)\n- Android: faster USB/Wi-Fi stream handoff without WifiLock or reconnect loops (#2881)\n- Lower Liquid Glass WebGL slow-frame fallback threshold to 50 ms (#2892)\n- Scoop, Homebrew and winget manifests for 0.13.11\n- Release 0.13.11 (#2891)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.67/PhoneBox.ipa",
-      "size": 5603074
+      "version": "0.1.0.68",
+      "versionDate": "2027-01-01T07:19:03Z",
+      "versionDescription": "- Update README.md\n- Widgets read nothing while the panel is paused (#2924)\n- Roadmap: a needle meter and the Tape Deck theme (#2925) (#2926)\n- Settings: the setup guide keeps its search results and focus, and the drop highlight is right on a full page (#2923)\n- QUOTA-ARCHITECTURE: clarify how stale readings are detected (#2920)\n- Share chart and ring renderers without changing drawing (#2912)\n- Jellyfin: stop polling while the panel is idle (#2906)\n- PLUGINS-DESIGN: note that Settings preview skips marker recovery (#2919)\n- Settings: ignore superseded city-search responses (#1699 follow-up) (#2911)\n- Lights: stop polling while the panel is idle (#2907)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.68/PhoneBox.ipa",
+      "size": 5605049
     }
   ],
   "news": []
