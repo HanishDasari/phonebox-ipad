@@ -25,6 +25,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.69",
+          "buildVersion": "69",
+          "date": "2027-01-01T20:08:07Z",
+          "localizedDescription": "- Template gallery: one line that leads to the community add-ons (#2936) (#2945)\n- Device batteries: a Logitech device that is slow to answer is not forgotten (#2712) (#2941)\n- Keys: a number on the keypad while Alt is held, as in alt+num10 (#2935) (#2938)\n- Roadmap: Stargazing in the Forecast widget and the phone mic on macOS (#2944)\n- Dot matrix theme (#2902) (#2939)\n- Stocks: a narrow row stays on one line (#2940)\n- Gauge: a needle meter as a second look (#2927)\n- docs: list the Base USDC push recipe for the Pushed value widget (#2928)\n- Custom HTML: an optional name for the card in the layout editor (#2932) (#2933)\n- Custom HTML: no white box while its page is loading (#2931)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.69/PhoneBox.ipa",
+          "size": 5632076,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.68",
           "buildVersion": "68",
           "date": "2027-01-01T07:19:03Z",
@@ -104,22 +113,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.58/PhoneBox.ipa",
           "size": 5382080,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.57",
-          "buildVersion": "57",
-          "date": "2026-12-27T06:05:01Z",
-          "localizedDescription": "- Now playing: show what a Sonos speaker plays (read only) (#2574)\n- Task board: Jira Cloud as a read-only source (#2579)\n- Synced lyrics: three more styles, Poster, Flash and Vinyl (#1974)\n- Settings: find settings by their labels and headings (#2577)\n- Lights: send a change only to the light the panel showed (#2585)\n- Scoop and winget manifests for 0.13.3\n- Release 0.13.3 (#2595)\n- Permission cards: longer requests are shown whole (#2594)\n- Control Deck: run Streamer.bot actions, picked from its own list (#2575)\n- Codex: active sessions no longer disappear when Windows delays a file's write time (#2586)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.57/PhoneBox.ipa",
-          "size": 5379680,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.68",
-      "versionDate": "2027-01-01T07:19:03Z",
-      "versionDescription": "- Update README.md\n- Widgets read nothing while the panel is paused (#2924)\n- Roadmap: a needle meter and the Tape Deck theme (#2925) (#2926)\n- Settings: the setup guide keeps its search results and focus, and the drop highlight is right on a full page (#2923)\n- QUOTA-ARCHITECTURE: clarify how stale readings are detected (#2920)\n- Share chart and ring renderers without changing drawing (#2912)\n- Jellyfin: stop polling while the panel is idle (#2906)\n- PLUGINS-DESIGN: note that Settings preview skips marker recovery (#2919)\n- Settings: ignore superseded city-search responses (#1699 follow-up) (#2911)\n- Lights: stop polling while the panel is idle (#2907)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.68/PhoneBox.ipa",
-      "size": 5605049
+      "version": "0.1.0.69",
+      "versionDate": "2027-01-01T20:08:07Z",
+      "versionDescription": "- Template gallery: one line that leads to the community add-ons (#2936) (#2945)\n- Device batteries: a Logitech device that is slow to answer is not forgotten (#2712) (#2941)\n- Keys: a number on the keypad while Alt is held, as in alt+num10 (#2935) (#2938)\n- Roadmap: Stargazing in the Forecast widget and the phone mic on macOS (#2944)\n- Dot matrix theme (#2902) (#2939)\n- Stocks: a narrow row stays on one line (#2940)\n- Gauge: a needle meter as a second look (#2927)\n- docs: list the Base USDC push recipe for the Pushed value widget (#2928)\n- Custom HTML: an optional name for the card in the layout editor (#2932) (#2933)\n- Custom HTML: no white box while its page is loading (#2931)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.69/PhoneBox.ipa",
+      "size": 5632076
     }
   ],
   "news": []
