@@ -25,6 +25,15 @@
       },
       "versions": [
         {
+          "version": "0.1.0.70",
+          "buildVersion": "70",
+          "date": "2027-01-02T06:50:15Z",
+          "localizedDescription": "- Calendar test: another test's wake-up no longer fails it; finished roadmap notes removed (#2958)\n- Forecast: add a Stargazing range for planning a night at the telescope (#2947)\n- Add PhoneBox Now Playing to community add-ons (#2956)\n- Now playing: tap the track title to run a per-widget shortcut (#2948) (#2952)\n- Add macOS disk read and write rates via IOKit (#2949)\n- Plugins settings: refresh catalog on list failure and ignore stale catalog responses (#2954)\n- Safe graphics: keep keyboard focus on the chosen mode in the overview menu (#2953)",
+          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.70/PhoneBox.ipa",
+          "size": 5641409,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.0.69",
           "buildVersion": "69",
           "date": "2027-01-01T20:08:07Z",
@@ -104,22 +113,13 @@
           "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.60/PhoneBox.ipa",
           "size": 5442168,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0.58",
-          "buildVersion": "58",
-          "date": "2026-12-27T13:41:44Z",
-          "localizedDescription": "- Exchange rates: a switched-on central bank shows its currency (#2610)\n- Macros: conditions on the app in front, microphone, camera, time and OBS (#2593)\n- Translations: a corrected text shows in widgets that write it once (#2587)\n- WorkBuddy: today's card and session count follow the edition filter (#2599)\n- Synced lyrics: word times from your own .lrc files (#2601)\n- Playback position: the slider follows the player after a seek (#2597)\n- Test: the slow Freebox history no longer depends on the machine's speed (#2600)",
-          "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.58/PhoneBox.ipa",
-          "size": 5382080,
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.0.69",
-      "versionDate": "2027-01-01T20:08:07Z",
-      "versionDescription": "- Template gallery: one line that leads to the community add-ons (#2936) (#2945)\n- Device batteries: a Logitech device that is slow to answer is not forgotten (#2712) (#2941)\n- Keys: a number on the keypad while Alt is held, as in alt+num10 (#2935) (#2938)\n- Roadmap: Stargazing in the Forecast widget and the phone mic on macOS (#2944)\n- Dot matrix theme (#2902) (#2939)\n- Stocks: a narrow row stays on one line (#2940)\n- Gauge: a needle meter as a second look (#2927)\n- docs: list the Base USDC push recipe for the Pushed value widget (#2928)\n- Custom HTML: an optional name for the card in the layout editor (#2932) (#2933)\n- Custom HTML: no white box while its page is loading (#2931)",
-      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.69/PhoneBox.ipa",
-      "size": 5632076
+      "version": "0.1.0.70",
+      "versionDate": "2027-01-02T06:50:15Z",
+      "versionDescription": "- Calendar test: another test's wake-up no longer fails it; finished roadmap notes removed (#2958)\n- Forecast: add a Stargazing range for planning a night at the telescope (#2947)\n- Add PhoneBox Now Playing to community add-ons (#2956)\n- Now playing: tap the track title to run a per-widget shortcut (#2948) (#2952)\n- Add macOS disk read and write rates via IOKit (#2949)\n- Plugins settings: refresh catalog on list failure and ignore stale catalog responses (#2954)\n- Safe graphics: keep keyboard focus on the chosen mode in the overview menu (#2953)",
+      "downloadURL": "https://github.com/HanishDasari/phonebox-ipad/releases/download/v0.1.0.70/PhoneBox.ipa",
+      "size": 5641409
     }
   ],
   "news": []
